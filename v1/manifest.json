@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "minClient": 0,
+  "generatedAt": "2026-12-07T14:11:35.176Z",
+  "files": {
+    "countries": {
+      "path": "countries.json",
+      "sha256": "da1562e309360e2a2496269e81d42f909043490460a2b2c84283a0429e331a19",
+      "bytes": 18868,
+      "updatedAt": "2026-12-07T14:11:35.176Z"
+    },
+    "embassies": {
+      "path": "embassies.json",
+      "sha256": "b5765abad6d68967c66c46f476c853693764063c7b0cffe52c138ac3ee0b4f60",
+      "bytes": 310332,
+      "updatedAt": "2026-12-07T14:08:01.866Z"
+    },
+    "emergency-numbers": {
+      "path": "emergency-numbers.json",
+      "sha256": "59853b113615e0418b59e214b7b81ab892df3660838d5db9b0eff1f6cdf7990f",
+      "bytes": 4011,
+      "updatedAt": "2026-12-07T14:08:01.866Z"
+    },
+    "holidays": {
+      "path": "holidays.json",
+      "sha256": "5c0b7f268cda5ae4d7e85af9aea9570a8a4e9090d8608a18341e90f1c8b0b15e",
+      "bytes": 80971,
+      "updatedAt": "2026-12-07T14:08:01.866Z"
+    },
+    "tax-free": {
+      "path": "tax-free.json",
+      "sha256": "35af29a858068a3a341d1b0df565a3483d85af90ea8a40be95acfcd53c6f5896",
+      "bytes": 9320,
+      "updatedAt": "2026-12-07T14:08:01.866Z"
+    }
+  }
+}

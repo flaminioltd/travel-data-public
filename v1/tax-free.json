@@ -1,0 +1,385 @@
+{
+ "verifiedOn": "2026-11-18",
+ "schedule": "Re-check every 2 January and 1 July (rates and thresholds change at the start of each half-year).",
+ "data": {
+  "GB": {
+   "available": false,
+   "minSpend": null,
+   "note": "Tourist VAT refunds ended on 1 January 2021.",
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "US": {
+   "available": false,
+   "minSpend": null,
+   "note": "No national VAT. A few states refund sales tax to foreign visitors.",
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "CA": {
+   "available": false,
+   "minSpend": null,
+   "note": "The visitor GST/HST rebate ended in 2007.",
+   "verified": true,
+   "source": "Canada Revenue Agency"
+  },
+  "NZ": {
+   "available": false,
+   "minSpend": null,
+   "note": "No GST refund for tourists.",
+   "verified": true,
+   "source": "Inland Revenue NZ"
+  },
+  "IN": {
+   "available": false,
+   "minSpend": null,
+   "note": "No operational GST refund for tourists (rules never notified, Nov 2026).",
+   "verified": true,
+   "source": "IGST Act s.15; FIEO statement 2026"
+  },
+  "BR": {
+   "available": false,
+   "minSpend": null,
+   "note": "No national scheme yet; federal Tax Free planned for 2027. Rio de Janeiro has a state ICMS refund in preparation.",
+   "verified": true,
+   "source": "Complementary law on tax reform (Jan 2025); Sefaz-RJ"
+  },
+  "AU": {
+   "available": true,
+   "minSpend": {
+    "amount": 300,
+    "currency": "AUD"
+   },
+   "note": "Tourist Refund Scheme: per business, goods carried out within 60 days.",
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "IE": {
+   "available": true,
+   "minSpend": {
+    "amount": 75,
+    "currency": "EUR"
+   },
+   "note": "Per export voucher. Goods of EUR 2,000 or more need a customs stamp.",
+   "verified": true,
+   "source": "Revenue.ie: Retail Export Scheme"
+  },
+  "FR": {
+   "available": true,
+   "minSpend": {
+    "amount": 100.01,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping; Global Blue"
+  },
+  "ES": {
+   "available": true,
+   "minSpend": {
+    "amount": 0,
+    "currency": "EUR"
+   },
+   "note": "No minimum since 2018.",
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping; Global Blue"
+  },
+  "IT": {
+   "available": true,
+   "minSpend": {
+    "amount": 70.01,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Global Blue"
+  },
+  "TR": {
+   "available": true,
+   "minSpend": {
+    "amount": 1000,
+    "currency": "TRY"
+   },
+   "note": "Per store. Threshold changes often with the lira.",
+   "verified": true,
+   "source": "Planet; Global Blue (Nov 2026)"
+  },
+  "DE": {
+   "available": true,
+   "minSpend": {
+    "amount": 50.01,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "GR": {
+   "available": true,
+   "minSpend": {
+    "amount": 50,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping; Global Blue"
+  },
+  "AT": {
+   "available": true,
+   "minSpend": {
+    "amount": 75.01,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "PT": {
+   "available": true,
+   "minSpend": {
+    "amount": 61.35,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "NL": {
+   "available": true,
+   "minSpend": {
+    "amount": 50,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "PL": {
+   "available": true,
+   "minSpend": {
+    "amount": 200,
+    "currency": "PLN"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "HR": {
+   "available": true,
+   "minSpend": {
+    "amount": 100.01,
+    "currency": "EUR"
+   },
+   "note": "Over EUR 100 on one invoice, VAT included.",
+   "verified": true,
+   "source": "Croatian Customs (carina.gov.hr)"
+  },
+  "CZ": {
+   "available": true,
+   "minSpend": {
+    "amount": 2001,
+    "currency": "CZK"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "CH": {
+   "available": true,
+   "minSpend": {
+    "amount": 300,
+    "currency": "CHF"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "DK": {
+   "available": true,
+   "minSpend": {
+    "amount": 300,
+    "currency": "DKK"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "HU": {
+   "available": true,
+   "minSpend": {
+    "amount": 68001,
+    "currency": "HUF"
+   },
+   "note": "Purchase must exceed EUR 175 (HUF 68,000 in 2026).",
+   "verified": true,
+   "source": "NAV (Hungarian Tax Administration)"
+  },
+  "SE": {
+   "available": true,
+   "minSpend": {
+    "amount": 200,
+    "currency": "SEK"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "BE": {
+   "available": true,
+   "minSpend": {
+    "amount": 125.01,
+    "currency": "EUR"
+   },
+   "note": null,
+   "verified": true,
+   "source": "Wikipedia: Tax-free shopping"
+  },
+  "NO": {
+   "available": true,
+   "minSpend": {
+    "amount": 315,
+    "currency": "NOK"
+   },
+   "note": "Same store, same day.",
+   "verified": true,
+   "source": "Visit Norway"
+  },
+  "CN": {
+   "available": true,
+   "minSpend": {
+    "amount": 200,
+    "currency": "CNY"
+   },
+   "note": "Same store, same day (lowered from 500 in April 2025).",
+   "verified": true,
+   "source": "Ministry of Commerce notice, 27 Apr 2025"
+  },
+  "JP": {
+   "available": true,
+   "minSpend": {
+    "amount": 5000,
+    "currency": "JPY"
+   },
+   "note": "From 1 Nov 2026 you pay tax at the till and get it back after departure checks.",
+   "verified": true,
+   "source": "National Tax Agency; Narita Airport"
+  },
+  "TH": {
+   "available": true,
+   "minSpend": {
+    "amount": 2000,
+    "currency": "THB"
+   },
+   "note": "Same store, same day; goods leave within 60 days.",
+   "verified": true,
+   "source": "Thai Revenue Department"
+  },
+  "VN": {
+   "available": true,
+   "minSpend": {
+    "amount": 2000000,
+    "currency": "VND"
+   },
+   "note": "Invoices from one store on one day can be combined. Electronic refund since 1 Jul 2026; about 85% of the VAT is paid back.",
+   "verified": true,
+   "source": "Circular 84/2026/TT-BTC (Ministry of Finance)"
+  },
+  "KR": {
+   "available": true,
+   "minSpend": {
+    "amount": 15000,
+    "currency": "KRW"
+   },
+   "note": "Per receipt; some stores require KRW 30,000. Instant refund in store up to KRW 1 million per purchase.",
+   "verified": true,
+   "source": "Korea Tourism Organization guidance; 2026 operator guides"
+  },
+  "MX": {
+   "available": true,
+   "minSpend": {
+    "amount": 1200,
+    "currency": "MXN"
+   },
+   "note": "Sources differ on whether MXN 1,200 is the purchase or the VAT per invoice; MoneyBack pays about 9% to your card.",
+   "verified": false,
+   "source": "MoneyBack; SAT rules (no current official page found)"
+  },
+  "AR": {
+   "available": true,
+   "minSpend": {
+    "amount": 70,
+    "currency": "ARS"
+   },
+   "note": "Locally made goods only, per invoice. Validated digitally at ARCA kiosks when leaving.",
+   "verified": true,
+   "source": "ARCA RG 5843/2026; argentina.travel"
+  },
+  "AE": {
+   "available": true,
+   "minSpend": {
+    "amount": 250,
+    "currency": "AED"
+   },
+   "note": "Per receipt, excluding VAT. Refund is 87% of the VAT minus a small fixed fee; validate at the airport kiosk or in the Planet app.",
+   "verified": true,
+   "source": "UAE Federal Tax Authority (tax.gov.ae, Nov 2026)"
+  },
+  "MA": {
+   "available": true,
+   "minSpend": {
+    "amount": 2000,
+    "currency": "MAD"
+   },
+   "note": "Per store, VAT included. Have the form stamped by customs before check-in.",
+   "verified": true,
+   "source": "Global Blue (Nov 2026)"
+  },
+  "SG": {
+   "available": true,
+   "minSpend": {
+    "amount": 100,
+    "currency": "SGD"
+   },
+   "note": "Up to 3 receipts from the same store on the same day can be combined. Claim at the eTRS kiosk at Changi before check-in.",
+   "verified": true,
+   "source": "Global Blue; IRAS eTRS (Nov 2026)"
+  },
+  "CY": {
+   "available": true,
+   "minSpend": {
+    "amount": 50,
+    "currency": "EUR"
+   },
+   "note": "Non-EU residents only.",
+   "verified": true,
+   "source": "Global Blue (Nov 2026)"
+  },
+  "GE": {
+   "available": true,
+   "minSpend": {
+    "amount": 200,
+    "currency": "GEL"
+   },
+   "note": "Single receipt above GEL 200 excluding VAT, from a tax-free store. Leave within 3 months; refund at Tbilisi, Batumi or Kutaisi airport.",
+   "verified": true,
+   "source": "Revenue Service of Georgia (rs.ge); Tbilisi Airport (Nov 2026)"
+  },
+  "PH": {
+   "available": false,
+   "minSpend": null,
+   "note": "A tourist VAT refund law was passed and upheld in 2026 (PHP 3,000 minimum), but no refund counters are confirmed operational yet (Nov 2026).",
+   "verified": false,
+   "source": "Philstar, Manila Times (Jul 2026); Grant Thornton on the IRR"
+  },
+  "IS": {
+   "available": true,
+   "minSpend": {
+    "amount": 12000,
+    "currency": "ISK"
+   },
+   "note": "Per receipt, VAT included. Non-EEA residents only.",
+   "verified": true,
+   "source": "Global Blue (Nov 2026)"
+  }
+ }
+}
