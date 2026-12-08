@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "minClient": 0,
-  "generatedAt": "2026-12-07T14:11:35.176Z",
+  "generatedAt": "2026-12-08T10:08:32.660Z",
   "files": {
     "countries": {
       "path": "countries.json",
@@ -32,6 +32,12 @@
       "sha256": "35af29a858068a3a341d1b0df565a3483d85af90ea8a40be95acfcd53c6f5896",
       "bytes": 9320,
       "updatedAt": "2026-12-07T14:08:01.866Z"
+    },
+    "visa": {
+      "path": "visa.json",
+      "sha256": "c9156d4dd468079557543a6e308b333f2e58beb294eb138cf9ad596cab0bbc5d",
+      "bytes": 91417,
+      "updatedAt": "2026-12-08T10:08:32.660Z"
     }
   }
 }

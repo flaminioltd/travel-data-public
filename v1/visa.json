@@ -1,0 +1,4150 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-08T10:08:32.614Z",
+ "destinations": {
+  "AE": {
+   "immigrationUrl": "https://u.ae/en/information-and-services/visa-and-emirates-id",
+   "source": {
+    "name": "UAE Government portal (u.ae)",
+    "url": "https://u.ae/en/information-and-services/visa-and-emirates-id"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CN",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GE",
+      "GR",
+      "HR",
+      "HU",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180
+    },
+    {
+     "passports": [
+      "IE"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30
+    },
+    {
+     "passports": [
+      "MX"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 180
+    },
+    {
+     "passports": [
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "UAE tourist visa (online)",
+      "url": "https://icp.gov.ae/",
+      "validityMonths": 2,
+      "processing": "Usually a few working days"
+     }
+    },
+    {
+     "passports": [
+      "IN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "UAE tourist visa (online)",
+      "url": "https://icp.gov.ae/",
+      "validityMonths": 2,
+      "processing": "Usually a few working days"
+     },
+     "notes": {
+      "en": "Indian citizens with a valid US visa or green card, or UK or EU residence, can get a 14-day visa on arrival instead.",
+      "he": "אזרחי הודו עם אשרה אמריקאית בתוקף או גרין קארד, או תושבות בבריטניה או באיחוד האירופי, יכולים לקבל במקום זאת אשרה בהגעה ל־14 יום."
+     }
+    }
+   ]
+  },
+  "AR": {
+   "immigrationUrl": "https://www.argentina.gob.ar/interior/migraciones",
+   "source": {
+    "name": "Dirección Nacional de Migraciones",
+    "url": "https://www.argentina.gob.ar/interior/migraciones"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GE",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TH",
+      "TR",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90
+    },
+    {
+     "passports": [
+      "CN",
+      "IN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "With a valid US visa or green card you can enter without an Argentine visa for up to 90 days.",
+      "he": "עם אשרה אמריקאית בתוקף או גרין קארד אפשר להיכנס בלי אשרה ארגנטינאית עד 90 יום."
+     }
+    },
+    {
+     "passports": [
+      "PH",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "With a valid US visa you can apply online for an AVE (electronic travel authorisation) instead, for up to 90 days.",
+      "he": "עם אשרה אמריקאית בתוקף אפשר להגיש במקום זאת בקשה מקוונת ל־AVE (אישור נסיעה אלקטרוני), לעד 90 יום."
+     }
+    },
+    {
+     "passports": [
+      "MA"
+     ],
+     "status": "visa_required"
+    }
+   ]
+  },
+  "AT": {
+   "immigrationUrl": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550010",
+   "source": {
+    "name": "oesterreich.gv.at (Austrian government portal)",
+    "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550020"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "AU": {
+   "immigrationUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder/visit",
+   "source": {
+    "name": "Department of Home Affairs",
+    "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "eta",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "eVisitor (subclass 651)",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+      "fee": {
+       "amount": 0,
+       "currency": "AUD"
+      },
+      "validityMonths": 12,
+      "processing": "Usually within a few days"
+     },
+     "notes": {
+      "en": "Free. Visit as often as you like within 12 months.",
+      "he": "ללא תשלום. אפשר לבקר כמה פעמים שרוצים במשך 12 חודשים."
+     }
+    },
+    {
+     "passports": [
+      "CA",
+      "JP",
+      "KR",
+      "SG",
+      "US"
+     ],
+     "status": "eta",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "ETA (subclass 601)",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+      "fee": {
+       "amount": 20,
+       "currency": "AUD"
+      },
+      "validityMonths": 12,
+      "processing": "Usually within a day"
+     },
+     "notes": {
+      "en": "Apply in the AustralianETA app.",
+      "he": "מגישים באפליקציית AustralianETA."
+     }
+    },
+    {
+     "passports": [
+      "NZ"
+     ],
+     "status": "visa_free",
+     "unlimitedStay": true,
+     "notes": {
+      "en": "Special Category visa (444) is granted on arrival. You can live and work in Australia.",
+      "he": "אשרה מקטגוריה מיוחדת (444) ניתנת בהגעה. אפשר לגור ולעבוד באוסטרליה."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "BR",
+      "CN",
+      "GE",
+      "IL",
+      "IN",
+      "MA",
+      "MX",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "Visitor visa (subclass 600)",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600",
+      "fee": {
+       "amount": 200,
+       "currency": "AUD"
+      },
+      "validityMonths": 12,
+      "processing": "Usually a few weeks"
+     },
+     "notes": {
+      "en": "Applied for online in ImmiAccount before you travel. The visa decides how long you can stay (often 3 months, up to 12).",
+      "he": "מגישים באינטרנט ב־ImmiAccount לפני הנסיעה. האשרה קובעת את משך השהייה (לרוב 3 חודשים, עד 12)."
+     }
+    }
+   ]
+  },
+  "BE": {
+   "immigrationUrl": "https://dofi.ibz.be/en/themes/third-country-nationals/short-stay",
+   "source": {
+    "name": "Immigration Office (DOFI)",
+    "url": "https://dofi.ibz.be/en/themes/entry/border-control/visa/visa-type-c-visa-short-stay/list-third-countries-are-required-hold"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "BR": {
+   "immigrationUrl": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos",
+   "source": {
+    "name": "Ministry of Foreign Affairs of Brazil (Itamaraty)",
+    "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GE",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MA",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PH",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "TH",
+      "TR"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180
+    },
+    {
+     "passports": [
+      "CN",
+      "SG"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30
+    },
+    {
+     "passports": [
+      "AU",
+      "CA",
+      "US"
+     ],
+     "status": "evisa",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "Brazil eVisa",
+      "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/vistos",
+      "fee": {
+       "amount": 80.9,
+       "currency": "USD"
+      },
+      "validityMonths": 120,
+      "processing": "Usually 5 to 10 working days"
+     }
+    },
+    {
+     "passports": [
+      "IN",
+      "VN"
+     ],
+     "status": "visa_required"
+    }
+   ]
+  },
+  "CA": {
+   "immigrationUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+   "source": {
+    "name": "Immigration, Refugees and Citizenship Canada",
+    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 180
+    },
+    {
+     "passports": [
+      "AE",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK"
+     ],
+     "status": "eta",
+     "maxStayDays": 180,
+     "authorization": {
+      "name": "Canada eTA",
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+      "fee": {
+       "amount": 7,
+       "currency": "CAD"
+      },
+      "validityMonths": 60,
+      "processing": "Usually within minutes"
+     },
+     "notes": {
+      "en": "Needed to fly to Canada, not by land or sea. Romanian citizens need an ePassport.",
+      "he": "נדרש לטיסה לקנדה, לא בכניסה ביבשה או בים. אזרחי רומניה צריכים דרכון ביומטרי."
+     }
+    },
+    {
+     "passports": [
+      "AR",
+      "BR",
+      "MA",
+      "MX",
+      "PH",
+      "TH"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Visitor visa, unless you held a Canadian visitor visa in the last 10 years or now hold a valid US non-immigrant visa and fly in: then an eTA (CAD 7) is enough.",
+      "he": "נדרשת אשרת מבקר, אלא אם הייתה לך אשרת מבקר קנדית ב־10 השנים האחרונות או שיש לך כעת אשרת ארה\"ב בתוקף: אז בהגעה בטיסה מספיק eTA (7 דולר קנדי)."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required"
+    }
+   ]
+  },
+  "CH": {
+   "immigrationUrl": "https://www.sem.admin.ch/sem/en/home/themen/einreise/info-einreise/voraussetzungen-nach-staat.html",
+   "source": {
+    "name": "State Secretariat for Migration (SEM)",
+    "url": "https://www.sem.admin.ch/sem/en/home/themen/einreise/info-einreise/voraussetzungen-nach-staat.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "CN": {
+   "immigrationUrl": "https://en.nia.gov.cn/n147418/n147463/c183390/content.html",
+   "source": {
+    "name": "National Immigration Administration of China",
+    "url": "https://en.nia.gov.cn/n147418/n147463/c183390/content.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "AD",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BH",
+      "BR",
+      "CA",
+      "CH",
+      "CL",
+      "CY",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "KW",
+      "LI",
+      "LU",
+      "LV",
+      "MC",
+      "ME",
+      "MK",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "OM",
+      "PE",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SA",
+      "SE",
+      "SI",
+      "SK",
+      "UY"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30,
+     "effectiveUntil": "2028-12-31",
+     "notes": {
+      "en": "Ordinary passports, for tourism, business, visiting family or friends, exchanges and transit.",
+      "he": "לדרכונים רגילים, לתיירות, עסקים, ביקור משפחה או חברים, חילופים ומעבר."
+     }
+    },
+    {
+     "passports": [
+      "AD",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BH",
+      "BR",
+      "CA",
+      "CH",
+      "CL",
+      "CY",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "KW",
+      "LI",
+      "LU",
+      "LV",
+      "MC",
+      "ME",
+      "MK",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "OM",
+      "PE",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SA",
+      "SE",
+      "SI",
+      "SK",
+      "UY"
+     ],
+     "status": "visa_required",
+     "effectiveFrom": "2029-01-01"
+    },
+    {
+     "passports": [
+      "AE",
+      "GE",
+      "SG",
+      "TH"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30
+    },
+    {
+     "passports": [
+      "CZ",
+      "IL",
+      "IN",
+      "MA",
+      "MX",
+      "PH",
+      "TR",
+      "US",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Tourist visa (L). Some nationalities can transit without a visa for up to 240 hours (10 days) on the way to a third country.",
+      "he": "אשרת תייר (L). חלק מהאזרחויות יכולות לעבור בלי אשרה עד 240 שעות (10 ימים) בדרך למדינה שלישית."
+     }
+    }
+   ]
+  },
+  "CY": {
+   "immigrationUrl": "https://mfa.gov.cy/visa-information.html",
+   "source": {
+    "name": "Ministry of Foreign Affairs of the Republic of Cyprus",
+    "url": "https://mfa.gov.cy/visa-information.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Cyprus is not in the Schengen area: days spent in Cyprus are counted separately from Schengen days.",
+      "he": "קפריסין אינה חלק מאזור שנגן: הימים בקפריסין נספרים בנפרד מימי שנגן."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "A Cyprus national visa is needed; a Schengen visa alone may not be enough. Check the official site.",
+      "he": "נדרשת אשרה לאומית של קפריסין; ייתכן שאשרת שנגן לבדה אינה מספיקה. יש לבדוק באתר הרשמי."
+     }
+    },
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    }
+   ]
+  },
+  "CZ": {
+   "immigrationUrl": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/list_of_states_whose_citizens_are_exempt/index.html",
+   "source": {
+    "name": "Ministry of Foreign Affairs of the Czech Republic",
+    "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/list_of_states_whose_citizens_are_exempt/index.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "DE": {
+   "immigrationUrl": "https://www.auswaertiges-amt.de/en/visa-service/231148",
+   "source": {
+    "name": "Federal Foreign Office",
+    "url": "https://www.auswaertiges-amt.de/de/einreiseundaufenthalt/staatenliste-zur-visumpflicht/207820"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "DK": {
+   "immigrationUrl": "https://nyidanmark.dk/en-GB/You-want-to-apply/Short-stay-visa/Visa-free-visits",
+   "source": {
+    "name": "New to Denmark (Danish Immigration Service)",
+    "url": "https://nyidanmark.dk/en-GB/Words-and-concepts/US/Visum/Countries-with-a-visa-requirement-and-visa-free-countries"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "ES": {
+   "immigrationUrl": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Condiciones-de-entrada-en-Espana.aspx",
+   "source": {
+    "name": "Ministry of Foreign Affairs, EU and Cooperation",
+    "url": "https://www.exteriores.gob.es/Consulados/SAOPAULO/es/ServiciosConsulares/Documents/listapaisesvisado.pdf"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "FR": {
+   "immigrationUrl": "https://france-visas.gouv.fr/en/web/france-visas/short-stay-visa",
+   "source": {
+    "name": "France-Visas (Ministry for Europe and Foreign Affairs)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21921?lang=en"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "GB": {
+   "immigrationUrl": "https://www.gov.uk/check-uk-visa",
+   "source": {
+    "name": "UK Home Office (GOV.UK)",
+    "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "IE"
+     ],
+     "status": "free_movement"
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+     ],
+     "status": "eta",
+     "maxStayDays": 180,
+     "authorization": {
+      "name": "UK ETA",
+      "url": "https://www.gov.uk/eta",
+      "fee": {
+       "amount": 20,
+       "currency": "GBP"
+      },
+      "validityMonths": 24,
+      "processing": "Usually within 3 working days"
+     },
+     "notes": {
+      "en": "Apply in the UK ETA app or on GOV.UK. Valid for 2 years or until your passport expires.",
+      "he": "מגישים באפליקציית UK ETA או באתר GOV.UK. בתוקף שנתיים או עד שתוקף הדרכון פג."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Standard Visitor visa, applied for online before you travel.",
+      "he": "אשרת מבקר רגילה (Standard Visitor), מגישים באינטרנט לפני הנסיעה."
+     }
+    }
+   ]
+  },
+  "GE": {
+   "immigrationUrl": "https://www.geoconsul.gov.ge/",
+   "source": {
+    "name": "Ministry of Foreign Affairs of Georgia (consular)",
+    "url": "https://www.geoconsul.gov.ge/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TH",
+      "TR",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 365
+    },
+    {
+     "passports": [
+      "CN"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30
+    },
+    {
+     "passports": [
+      "IN",
+      "PH",
+      "VN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "Georgia e-Visa",
+      "url": "https://www.evisa.gov.ge/",
+      "validityMonths": 3,
+      "processing": "Usually 5 working days"
+     },
+     "notes": {
+      "en": "Visa-free for 90 days in 180 with a valid US, UK or Schengen visa or residence permit.",
+      "he": "ללא אשרה עד 90 יום ב־180 עם אשרה או היתר שהייה בתוקף של ארה\"ב, בריטניה או שנגן."
+     }
+    },
+    {
+     "passports": [
+      "MA"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "No e-Visa. Visa-free for 90 days in 180 with a multiple-entry US, UK or Schengen visa or residence permit valid at least 1 more year.",
+      "he": "אין אשרה אלקטרונית. ללא אשרה עד 90 יום ב־180 עם אשרה רב־כניסתית או היתר שהייה של ארה\"ב, בריטניה או שנגן, בתוקף לפחות שנה נוספת."
+     }
+    }
+   ]
+  },
+  "GR": {
+   "immigrationUrl": "https://www.mfa.gr/en/visas-for-foreigners-traveling-to-greece/",
+   "source": {
+    "name": "Hellenic Ministry of Foreign Affairs",
+    "url": "https://www.mfa.gr/en/visas-for-foreigners-traveling-to-greece/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "HR": {
+   "immigrationUrl": "https://mvep.gov.hr/consular-information-130483/visas-180450/visa-requirements-overview-180451/180451",
+   "source": {
+    "name": "Ministry of Foreign and European Affairs",
+    "url": "https://mvep.gov.hr/consular-information-130483/visas-180450/visa-requirements-overview-180451/180451"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "HU": {
+   "immigrationUrl": "https://oif.gov.hu/factsheets/information-notice-for-persons-entitled-to-a-visa-free-stay",
+   "source": {
+    "name": "National Directorate-General for Aliens Policing",
+    "url": "https://oif.gov.hu/factsheets/information-notice-for-persons-entitled-to-a-visa-free-stay"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "IE": {
+   "immigrationUrl": "https://www.irishimmigration.ie/coming-to-visit-ireland/",
+   "source": {
+    "name": "Department of Foreign Affairs (ireland.ie), list of visa required nationalities",
+    "url": "https://assets.ireland.ie/documents/List_of_Visa_Required_Non_Visa_Required_Nationalities_-_May_2025.pdf"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement"
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "notes": {
+      "en": "Ireland is not in the Schengen area. The immigration officer decides the length of stay at the border, up to 90 days.",
+      "he": "אירלנד אינה חלק מאזור שנגן. קצין ההגירה בגבול קובע את משך השהייה, עד 90 יום."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Irish short stay visa (C). A Schengen visa is not valid for Ireland. Some UK visa holders may enter under the British Irish Visa Scheme.",
+      "he": "אשרת שהייה קצרה של אירלנד (C). אשרת שנגן אינה תקפה באירלנד. חלק ממחזיקי אשרה בריטית יכולים להיכנס במסגרת British Irish Visa Scheme."
+     }
+    }
+   ]
+  },
+  "IN": {
+   "immigrationUrl": "https://indianvisaonline.gov.in/",
+   "source": {
+    "name": "Bureau of Immigration, Ministry of Home Affairs (Indian Visa Online)",
+    "url": "https://indianvisaonline.gov.in/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6,
+    "blankPages": 2
+   },
+   "rules": [
+    {
+     "passports": [
+      "JP",
+      "KR"
+     ],
+     "status": "visa_on_arrival",
+     "maxStayDays": 60,
+     "notes": {
+      "en": "Only at Bengaluru, Chennai, Delhi, Hyderabad, Kolkata and Mumbai airports. INR 2,000. The e-Visa is also available.",
+      "he": "רק בשדות התעופה בנגלור, צ'נאי, דלהי, היידראבאד, קולקטה ומומבאי. 2,000 רופי. אפשר גם להוציא e-Visa."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GE",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MA",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PH",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TH",
+      "US",
+      "VN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "India e-Tourist Visa",
+      "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+      "validityMonths": 1,
+      "processing": "Apply at least 4 days before arrival"
+     },
+     "notes": {
+      "en": "30-day e-Tourist Visa (double entry). 1-year and 5-year versions allow longer trips. Fee depends on nationality. UAE citizens who had an Indian visa before can also get a visa on arrival.",
+      "he": "e-Visa לתיירות ל־30 יום (שתי כניסות). יש גם גרסאות לשנה ולחמש שנים לנסיעות ארוכות יותר. העלות תלויה באזרחות. אזרחי איחוד האמירויות שהייתה להם בעבר אשרה להודו יכולים לקבל גם אשרה בהגעה."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "TR"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Tourist visa from an Indian mission.",
+      "he": "אשרת תייר מנציגות הודית."
+     }
+    }
+   ]
+  },
+  "IS": {
+   "immigrationUrl": "https://island.is/en/do-you-need-a-visa",
+   "source": {
+    "name": "island.is (Icelandic government portal)",
+    "url": "https://island.is/en/do-you-need-a-visa"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "IT": {
+   "immigrationUrl": "https://vistoperitalia.esteri.it/?lang=en",
+   "source": {
+    "name": "Ministry of Foreign Affairs (Il visto per l'Italia)",
+    "url": "https://vistoperitalia.esteri.it/?lang=en"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "JP": {
+   "immigrationUrl": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+   "source": {
+    "name": "Ministry of Foreign Affairs of Japan",
+    "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "TH"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 15,
+     "notes": {
+      "en": "Needs an ePassport.",
+      "he": "נדרש דרכון ביומטרי."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TR",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "notes": {
+      "en": "Visitors from Ireland, the UK, Germany, Austria, Switzerland, Liechtenstein and Mexico can extend to 6 months at an immigration office.",
+      "he": "מבקרים מאירלנד, בריטניה, גרמניה, אוסטריה, שווייץ, ליכטנשטיין ומקסיקו יכולים להאריך ל־6 חודשים במשרד ההגירה."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "MA",
+      "PH",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-term stay visa. Residents of some countries can apply online through JAPAN eVISA.",
+      "he": "אשרת שהייה קצרה. תושבי חלק מהמדינות יכולים להגיש באינטרנט דרך JAPAN eVISA."
+     }
+    }
+   ]
+  },
+  "KR": {
+   "immigrationUrl": "https://www.k-eta.go.kr/",
+   "source": {
+    "name": "Ministry of Justice, K-ETA",
+    "url": "https://www.k-eta.go.kr/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "AU",
+      "BE",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "GB",
+      "IT",
+      "JP",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "SE",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "effectiveUntil": "2027-12-31",
+     "notes": {
+      "en": "Fill in the e-Arrival Card online before you land.",
+      "he": "יש למלא את כרטיס ההגעה האלקטרוני (e-Arrival Card) באינטרנט לפני הנחיתה."
+     }
+    },
+    {
+     "passports": [
+      "CA"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 180,
+     "effectiveUntil": "2027-12-31",
+     "notes": {
+      "en": "Fill in the e-Arrival Card online before you land.",
+      "he": "יש למלא את כרטיס ההגעה האלקטרוני (e-Arrival Card) באינטרנט לפני הנחיתה."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "BR",
+      "CH",
+      "CZ",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "MA",
+      "MX",
+      "PT",
+      "TH",
+      "TR"
+     ],
+     "status": "eta",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "K-ETA",
+      "url": "https://www.k-eta.go.kr/",
+      "fee": {
+       "amount": 10000,
+       "currency": "KRW"
+      },
+      "validityMonths": 36,
+      "processing": "Apply at least 72 hours before boarding"
+     }
+    },
+    {
+     "passports": [
+      "CY"
+     ],
+     "status": "eta",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "K-ETA",
+      "url": "https://www.k-eta.go.kr/",
+      "fee": {
+       "amount": 10000,
+       "currency": "KRW"
+      },
+      "validityMonths": 36,
+      "processing": "Apply at least 72 hours before boarding"
+     }
+    },
+    {
+     "passports": [
+      "AT",
+      "AU",
+      "BE",
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "GB",
+      "IT",
+      "JP",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "SE",
+      "SG",
+      "US"
+     ],
+     "status": "eta",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "K-ETA",
+      "url": "https://www.k-eta.go.kr/",
+      "fee": {
+       "amount": 10000,
+       "currency": "KRW"
+      },
+      "validityMonths": 36,
+      "processing": "Apply at least 72 hours before boarding"
+     },
+     "effectiveFrom": "2028-01-01"
+    },
+    {
+     "passports": [
+      "CA"
+     ],
+     "status": "eta",
+     "maxStayDays": 180,
+     "authorization": {
+      "name": "K-ETA",
+      "url": "https://www.k-eta.go.kr/",
+      "fee": {
+       "amount": 10000,
+       "currency": "KRW"
+      },
+      "validityMonths": 36,
+      "processing": "Apply at least 72 hours before boarding"
+     },
+     "effectiveFrom": "2028-01-01"
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "PH",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-term visit visa (C-3). Some nationalities can apply online through the Korea Visa Portal.",
+      "he": "אשרת ביקור קצר (C-3). חלק מהאזרחויות יכולות להגיש באינטרנט דרך Korea Visa Portal."
+     }
+    }
+   ]
+  },
+  "MA": {
+   "immigrationUrl": "https://www.acces-maroc.ma/",
+   "source": {
+    "name": "Ministry of Foreign Affairs of Morocco (Acces Maroc)",
+    "url": "https://www.acces-maroc.ma/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CN",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PH",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TR",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90
+    },
+    {
+     "passports": [
+      "IL",
+      "IN",
+      "TH",
+      "VN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "Morocco e-Visa",
+      "url": "https://www.acces-maroc.ma/",
+      "validityMonths": 3,
+      "processing": "Usually a few working days"
+     }
+    },
+    {
+     "passports": [
+      "GE"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "With a valid multiple-entry Schengen, US, UK or similar visa, or residence there, an e-visa may be possible.",
+      "he": "עם אשרה רב־כניסתית בתוקף של שנגן, ארה\"ב, בריטניה וכדומה, או תושבות שם, ייתכן שאפשר לקבל אשרה אלקטרונית."
+     }
+    }
+   ]
+  },
+  "MX": {
+   "immigrationUrl": "https://www.gob.mx/inm",
+   "source": {
+    "name": "Instituto Nacional de Migración",
+    "url": "https://www.gob.mx/inm"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 180,
+     "notes": {
+      "en": "The immigration officer decides the length of stay, up to 180 days. Fill in the FMM (Forma Migratoria Múltiple).",
+      "he": "קצין ההגירה קובע את משך השהייה, עד 180 יום. יש למלא טופס FMM."
+     }
+    },
+    {
+     "passports": [
+      "BR"
+     ],
+     "status": "evisa",
+     "maxStayDays": 180,
+     "authorization": {
+      "name": "Mexico electronic visa",
+      "url": "https://www.gob.mx/sre",
+      "validityMonths": 6,
+      "processing": "A few working days"
+     },
+     "notes": {
+      "en": "Single entry, arriving by air only. By land or sea you need a visa from a Mexican consulate.",
+      "he": "כניסה אחת, בהגעה בטיסה בלבד. בהגעה ביבשה או בים נדרשת אשרה מקונסוליה מקסיקנית."
+     }
+    },
+    {
+     "passports": [
+      "TR"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "Mexico electronic visa (SAE)",
+      "url": "https://www.gob.mx/sre",
+      "fee": {
+       "amount": 0,
+       "currency": "MXN"
+      },
+      "validityMonths": 1,
+      "processing": "Usually immediate"
+     },
+     "notes": {
+      "en": "Free, single entry, arriving by air only. Valid 30 days from issue.",
+      "he": "ללא תשלום, כניסה אחת, בהגעה בטיסה בלבד. בתוקף 30 יום מההנפקה."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "No visa needed if you hold a valid US, Canadian, UK, Japanese or Schengen visa, or residence in those countries.",
+      "he": "אין צורך באשרה למי שמחזיק אשרה בתוקף של ארה\"ב, קנדה, בריטניה, יפן או שנגן, או תושבות באחת מהן."
+     }
+    }
+   ]
+  },
+  "NL": {
+   "immigrationUrl": "https://www.government.nl/topics/holidays-and-travels/question-and-answer/which-visa-do-i-need-to-travel-to-the-netherlands",
+   "source": {
+    "name": "Government of the Netherlands",
+    "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/types-of-visa"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "NO": {
+   "immigrationUrl": "https://www.udi.no/en/want-to-apply/visit-and-holiday/to-visit-norway-without-a-visa/",
+   "source": {
+    "name": "Norwegian Directorate of Immigration (UDI)",
+    "url": "https://udi.no/en/word-definitions/persons-who-do-not-need-a-visa-to-visit-norway-/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "NZ": {
+   "immigrationUrl": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+   "source": {
+    "name": "Immigration New Zealand",
+    "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AU"
+     ],
+     "status": "visa_free",
+     "unlimitedStay": true,
+     "notes": {
+      "en": "Australian citizens can live and work in New Zealand.",
+      "he": "אזרחי אוסטרליה יכולים לגור ולעבוד בניו זילנד."
+     }
+    },
+    {
+     "passports": [
+      "GB"
+     ],
+     "status": "eta",
+     "maxStayDays": 180,
+     "authorization": {
+      "name": "NZeTA",
+      "url": "https://www.immigration.govt.nz/new-zealand-visas/preparing-a-visa-application/your-journey-to-new-zealand/before-you-travel-to-new-zealand/details-page/visa/nzeta",
+      "fee": {
+       "amount": 17,
+       "currency": "NZD"
+      },
+      "validityMonths": 24,
+      "processing": "Up to 72 hours"
+     },
+     "notes": {
+      "en": "The International Visitor Conservation and Tourism Levy (NZD 100) is paid together with the NZeTA.",
+      "he": "היטל המבקרים הבינלאומי (100 דולר ניו זילנדי) משולם יחד עם ה־NZeTA."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+     ],
+     "status": "eta",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "NZeTA",
+      "url": "https://www.immigration.govt.nz/new-zealand-visas/preparing-a-visa-application/your-journey-to-new-zealand/before-you-travel-to-new-zealand/details-page/visa/nzeta",
+      "fee": {
+       "amount": 17,
+       "currency": "NZD"
+      },
+      "validityMonths": 24,
+      "processing": "Up to 72 hours"
+     },
+     "notes": {
+      "en": "The International Visitor Conservation and Tourism Levy (NZD 100) is paid together with the NZeTA.",
+      "he": "היטל המבקרים הבינלאומי (100 דולר ניו זילנדי) משולם יחד עם ה־NZeTA."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "GE",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Visitor visa, applied for online before you travel.",
+      "he": "אשרת מבקר, מגישים באינטרנט לפני הנסיעה."
+     }
+    }
+   ]
+  },
+  "PH": {
+   "immigrationUrl": "https://dfa.gov.ph/",
+   "source": {
+    "name": "Department of Foreign Affairs of the Philippines",
+    "url": "https://dfa.gov.ph/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MA",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TH",
+      "TR",
+      "US",
+      "VN"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30,
+     "notes": {
+      "en": "Register on eTravel within 72 hours before arrival.",
+      "he": "יש להירשם ב־eTravel עד 72 שעות לפני ההגעה."
+     }
+    },
+    {
+     "passports": [
+      "BR",
+      "IL"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 59
+    },
+    {
+     "passports": [
+      "IN"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 14,
+     "notes": {
+      "en": "30 days with a valid US, Japanese, Australian, Canadian, Schengen, Singapore or UK visa or residence.",
+      "he": "30 יום עם אשרה או תושבות בתוקף של ארה\"ב, יפן, אוסטרליה, קנדה, שנגן, סינגפור או בריטניה."
+     }
+    },
+    {
+     "passports": [
+      "CN"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 14,
+     "effectiveUntil": "2028-01-15",
+     "notes": {
+      "en": "Only when arriving at Manila (NAIA) or Cebu (Mactan-Cebu). Cannot be extended. Needs a hotel booking and a return or onward ticket.",
+      "he": "רק בהגעה למנילה (NAIA) או לסבו (Mactan-Cebu). לא ניתן להארכה. נדרשים הזמנת מלון וכרטיס חזור או המשך."
+     }
+    },
+    {
+     "passports": [
+      "CN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 14,
+     "authorization": {
+      "name": "Philippine e-Visa",
+      "url": "https://evisa.gov.ph/",
+      "validityMonths": 3,
+      "processing": "A few working days"
+     },
+     "effectiveFrom": "2028-01-16"
+    },
+    {
+     "passports": [
+      "GE"
+     ],
+     "status": "visa_required"
+    }
+   ]
+  },
+  "PL": {
+   "immigrationUrl": "https://mos.cudzoziemcy.gov.pl/en/categories-information/visas-movement-free/visa-free-travel/",
+   "source": {
+    "name": "Office for Foreigners",
+    "url": "https://www.gov.pl/web/uae/list-of-countries-whose-citizens-can-travel-to-poland-without-visas"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "PT": {
+   "immigrationUrl": "https://www2.gov.pt/en/servicos/pedir-um-visto-schengen-de-curta-duracao",
+   "source": {
+    "name": "gov.pt (Portuguese government portal)",
+    "url": "https://www2.gov.pt/en/servicos/pedir-um-visto-schengen-de-curta-duracao"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "SE": {
+   "immigrationUrl": "https://migrationsverket.se/en/you-want-to-apply/visiting-sweden.html",
+   "source": {
+    "name": "Government Offices of Sweden",
+    "url": "https://government.se/government-policy/migration-and-asylum/list-of-foreign-citizens-who-require-visa-for-entry-into-sweden"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 3
+   },
+   "rules": [
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SI",
+      "SK"
+     ],
+     "status": "free_movement",
+     "notes": {
+      "en": "No visa needed. A valid passport or national ID card is enough.",
+      "he": "אין צורך באשרה. מספיק דרכון בתוקף או תעודת זהות לאומית."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "GB",
+      "GE",
+      "IL",
+      "JP",
+      "KR",
+      "MX",
+      "NZ",
+      "SG",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180,
+     "notes": {
+      "en": "Fingerprints and a photo are taken at the border (Entry/Exit System). ETIAS travel authorisation is planned for 2027 and not required yet.",
+      "he": "בגבול נלקחים טביעות אצבע ותמונה (מערכת הכניסה והיציאה, EES). אישור הנסיעה ETIAS מתוכנן ל־2027 ואינו נדרש עדיין."
+     }
+    },
+    {
+     "passports": [
+      "CN",
+      "IN",
+      "MA",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Short-stay Schengen visa (type C), applied for at the consulate of the main destination.",
+      "he": "נדרשת אשרת שנגן לשהייה קצרה (סוג C), בקונסוליה של יעד השהייה העיקרי."
+     }
+    }
+   ]
+  },
+  "SG": {
+   "immigrationUrl": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/check-if-you-need-entry-visa",
+   "source": {
+    "name": "Immigration & Checkpoints Authority (ICA)",
+    "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "KR"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "notes": {
+      "en": "Submit the free SG Arrival Card online within 3 days before arrival. The officer sets your length of stay on the e-Pass at the checkpoint.",
+      "he": "יש להגיש את כרטיס ההגעה SG Arrival Card (ללא תשלום) באינטרנט עד 3 ימים לפני ההגעה. משך השהייה נקבע ב־e-Pass בביקורת הגבולות."
+     }
+    },
+    {
+     "passports": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "notes": {
+      "en": "Submit the free SG Arrival Card online within 3 days before arrival. The officer sets your length of stay on the e-Pass at the checkpoint.",
+      "he": "יש להגיש את כרטיס ההגעה SG Arrival Card (ללא תשלום) באינטרנט עד 3 ימים לפני ההגעה. משך השהייה נקבע ב־e-Pass בביקורת הגבולות."
+     }
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "IL",
+      "JP",
+      "MX",
+      "NZ",
+      "PH",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30,
+     "notes": {
+      "en": "Submit the free SG Arrival Card online within 3 days before arrival. The officer sets your length of stay on the e-Pass at the checkpoint.",
+      "he": "יש להגיש את כרטיס ההגעה SG Arrival Card (ללא תשלום) באינטרנט עד 3 ימים לפני ההגעה. משך השהייה נקבע ב־e-Pass בביקורת הגבולות."
+     }
+    },
+    {
+     "passports": [
+      "GE",
+      "IN",
+      "MA"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "Singapore e-Visa",
+      "url": "https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements",
+      "fee": {
+       "amount": 30,
+       "currency": "SGD"
+      },
+      "validityMonths": 2,
+      "processing": "Usually 3 working days"
+     },
+     "notes": {
+      "en": "Applied for online through a Singapore-authorised visa agent or a local contact. Also submit the SG Arrival Card.",
+      "he": "מגישים באינטרנט דרך סוכן אשרות מורשה של סינגפור או איש קשר מקומי. יש גם להגיש את SG Arrival Card."
+     }
+    }
+   ]
+  },
+  "TH": {
+   "immigrationUrl": "https://www.thaievisa.go.th/",
+   "source": {
+    "name": "Ministry of Foreign Affairs of Thailand, Department of Consular Affairs",
+    "url": "https://consular.mfa.go.th/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "AR",
+      "BR",
+      "KR"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90
+    },
+    {
+     "passports": [
+      "AE",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CN",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GE",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IN",
+      "IS",
+      "IT",
+      "JP",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "PH",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "TR",
+      "US",
+      "VN"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30,
+     "notes": {
+      "en": "Fill in the Thailand Digital Arrival Card (TDAC) online within 3 days before arrival.",
+      "he": "יש למלא את כרטיס ההגעה הדיגיטלי של תאילנד (TDAC) באינטרנט עד 3 ימים לפני ההגעה."
+     }
+    },
+    {
+     "passports": [
+      "MA",
+      "MX"
+     ],
+     "status": "evisa",
+     "maxStayDays": 60,
+     "authorization": {
+      "name": "Thai e-Visa (tourist)",
+      "url": "https://www.thaievisa.go.th/",
+      "validityMonths": 3,
+      "processing": "Up to 14 working days"
+     }
+    }
+   ]
+  },
+  "TR": {
+   "immigrationUrl": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+   "source": {
+    "name": "Ministry of Foreign Affairs of Türkiye",
+    "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 2
+   },
+   "rules": [
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "BR",
+      "CA",
+      "CH",
+      "CN",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GE",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MA",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 90,
+     "periodDays": 180
+    },
+    {
+     "passports": [
+      "TH"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30
+    },
+    {
+     "passports": [
+      "CY",
+      "MX",
+      "VN"
+     ],
+     "status": "evisa",
+     "maxStayDays": 30,
+     "authorization": {
+      "name": "Türkiye e-Visa",
+      "url": "https://www.evisa.gov.tr/en/",
+      "validityMonths": 6,
+      "processing": "Usually immediate"
+     },
+     "notes": {
+      "en": "Fee depends on nationality and is shown on the e-Visa site. Single entry.",
+      "he": "העלות תלויה באזרחות ומוצגת באתר ה־e-Visa. כניסה אחת."
+     }
+    },
+    {
+     "passports": [
+      "IN",
+      "PH"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "Visa from a Turkish mission. With a valid Schengen, US, UK or Irish visa or residence permit, a 30-day e-Visa is possible.",
+      "he": "אשרה מנציגות טורקית. עם אשרה או היתר שהייה בתוקף של שנגן, ארה\"ב, בריטניה או אירלנד אפשר לקבל e-Visa ל־30 יום."
+     }
+    }
+   ]
+  },
+  "US": {
+   "immigrationUrl": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit.html",
+   "source": {
+    "name": "U.S. Department of State, Bureau of Consular Affairs",
+    "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 0
+   },
+   "rules": [
+    {
+     "passports": [
+      "AD",
+      "AT",
+      "AU",
+      "BE",
+      "BN",
+      "CH",
+      "CL",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IL",
+      "IS",
+      "IT",
+      "JP",
+      "KR",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MC",
+      "MT",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "QA",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "SM",
+      "TW"
+     ],
+     "status": "eta",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "ESTA",
+      "url": "https://esta.cbp.dhs.gov/",
+      "fee": {
+       "amount": 40,
+       "currency": "USD"
+      },
+      "validityMonths": 24,
+      "processing": "Usually within 72 hours"
+     },
+     "notes": {
+      "en": "Needs an ePassport. Not available if you visited Cuba, Iran, Iraq, North Korea, Libya, Somalia, Sudan, Syria or Yemen since 2011: apply for a visa instead.",
+      "he": "נדרש דרכון ביומטרי. אם ביקרת מאז 2011 בקובה, איראן, עיראק, צפון קוריאה, לוב, סומליה, סודן, סוריה או תימן, יש להגיש בקשה לאשרה."
+     }
+    },
+    {
+     "passports": [
+      "CA"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 180
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "BG",
+      "BR",
+      "CN",
+      "CY",
+      "GE",
+      "IN",
+      "MA",
+      "MX",
+      "PH",
+      "RO",
+      "TH",
+      "TR",
+      "VN"
+     ],
+     "status": "visa_required",
+     "notes": {
+      "en": "B-2 visitor visa with an interview at a U.S. embassy or consulate. Plan ahead: waiting times can be long.",
+      "he": "אשרת תייר B-2 עם ראיון בשגרירות או בקונסוליה של ארה\"ב. כדאי להתכונן מראש: זמני ההמתנה עשויים להיות ארוכים."
+     }
+    }
+   ]
+  },
+  "VN": {
+   "immigrationUrl": "https://evisa.gov.vn/",
+   "source": {
+    "name": "Vietnam National Authority of Tourism",
+    "url": "https://vietnam.travel/plan-your-trip/visa-requirements/"
+   },
+   "verifiedAt": "2026-12-08",
+   "passportValidity": {
+    "monthsBeyondStay": 6
+   },
+   "rules": [
+    {
+     "passports": [
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "GB",
+      "IT",
+      "JP",
+      "KR",
+      "NO",
+      "SE"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 45,
+     "effectiveUntil": "2028-03-14",
+     "notes": {
+      "en": "Needs a return or onward ticket.",
+      "he": "נדרש כרטיס חזור או המשך."
+     }
+    },
+    {
+     "passports": [
+      "BE",
+      "CH",
+      "CZ",
+      "HR",
+      "HU",
+      "NL",
+      "PL"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 45,
+     "effectiveUntil": "2028-08-14",
+     "notes": {
+      "en": "Needs a return or onward ticket.",
+      "he": "נדרש כרטיס חזור או המשך."
+     }
+    },
+    {
+     "passports": [
+      "SG",
+      "TH"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 30
+    },
+    {
+     "passports": [
+      "PH"
+     ],
+     "status": "visa_free",
+     "maxStayDays": 21
+    },
+    {
+     "passports": [
+      "AE",
+      "AR",
+      "AT",
+      "AU",
+      "BR",
+      "CA",
+      "CN",
+      "CY",
+      "GE",
+      "GR",
+      "IE",
+      "IL",
+      "IN",
+      "IS",
+      "MA",
+      "MX",
+      "NZ",
+      "PT",
+      "TR",
+      "US"
+     ],
+     "status": "evisa",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "Vietnam e-Visa",
+      "url": "https://evisa.gov.vn/",
+      "fee": {
+       "amount": 25,
+       "currency": "USD"
+      },
+      "validityMonths": 3,
+      "processing": "3 to 5 working days"
+     },
+     "notes": {
+      "en": "USD 25 single entry, USD 50 multiple entry. Apply only on the official site evisa.gov.vn.",
+      "he": "25 דולר לכניסה אחת, 50 דולר לכניסות מרובות. יש להגיש רק באתר הרשמי evisa.gov.vn."
+     }
+    },
+    {
+     "passports": [
+      "DE",
+      "DK",
+      "ES",
+      "FR",
+      "GB",
+      "IT",
+      "JP",
+      "KR",
+      "NO",
+      "SE"
+     ],
+     "status": "evisa",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "Vietnam e-Visa",
+      "url": "https://evisa.gov.vn/",
+      "fee": {
+       "amount": 25,
+       "currency": "USD"
+      },
+      "validityMonths": 3,
+      "processing": "3 to 5 working days"
+     },
+     "effectiveFrom": "2028-03-15",
+     "notes": {
+      "en": "USD 25 single entry, USD 50 multiple entry. Apply only on the official site evisa.gov.vn.",
+      "he": "25 דולר לכניסה אחת, 50 דולר לכניסות מרובות. יש להגיש רק באתר הרשמי evisa.gov.vn."
+     }
+    },
+    {
+     "passports": [
+      "BE",
+      "CH",
+      "CZ",
+      "HR",
+      "HU",
+      "NL",
+      "PL"
+     ],
+     "status": "evisa",
+     "maxStayDays": 90,
+     "authorization": {
+      "name": "Vietnam e-Visa",
+      "url": "https://evisa.gov.vn/",
+      "fee": {
+       "amount": 25,
+       "currency": "USD"
+      },
+      "validityMonths": 3,
+      "processing": "3 to 5 working days"
+     },
+     "effectiveFrom": "2028-08-15",
+     "notes": {
+      "en": "USD 25 single entry, USD 50 multiple entry. Apply only on the official site evisa.gov.vn.",
+      "he": "25 דולר לכניסה אחת, 50 דולר לכניסות מרובות. יש להגיש רק באתר הרשמי evisa.gov.vn."
+     }
+    }
+   ]
+  }
+ }
+}
