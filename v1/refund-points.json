@@ -1,0 +1,1946 @@
+{
+ "schema": 1,
+ "verifiedOn": "2026-12-21",
+ "schedule": "Re-check with tax-free.json every 2 January and 1 July, and when an airport or operator changes.",
+ "data": {
+  "GB": null,
+  "US": null,
+  "CA": null,
+  "NZ": null,
+  "IN": null,
+  "BR": null,
+  "AU": {
+   "verified": true,
+   "validation": {
+    "method": "app",
+    "system": "TRS"
+   },
+   "refund": [
+    "card",
+    "bank"
+   ],
+   "airports": [
+    {
+     "iata": "SYD",
+     "name": "Sydney",
+     "validate": "airside",
+     "url": "https://sydneyairport.com.au/info-sheet/tourist-refund-scheme-article"
+    },
+    {
+     "iata": "MEL",
+     "name": "Melbourne",
+     "validate": "airside",
+     "url": "https://www.melbourneairport.com.au/tourist-refund-scheme"
+    },
+    {
+     "iata": "BNE",
+     "name": "Brisbane",
+     "validate": "airside",
+     "url": "https://www.bne.com.au/passenger/passenger-information/tourist-refund-scheme"
+    },
+    {
+     "iata": "PER",
+     "name": "Perth",
+     "validate": "both",
+     "url": "https://www.perthairport.com.au/passenger-guide/tourist-refund-scheme"
+    },
+    {
+     "iata": "ADL",
+     "name": "Adelaide"
+    },
+    {
+     "iata": "OOL",
+     "name": "Gold Coast"
+    },
+    {
+     "iata": "CNS",
+     "name": "Cairns"
+    },
+    {
+     "iata": "DRW",
+     "name": "Darwin"
+    },
+    {
+     "iata": "CBR",
+     "name": "Canberra"
+    }
+   ],
+   "note": {
+    "en": "Enter the claim in the TRS app first. Large goods: show them at the ABF counter before check-in.",
+    "de": "Antrag zuerst in der TRS-App erfassen. Große Waren vor dem Check-in am ABF-Schalter zeigen.",
+    "es": "Registra primero la solicitud en la app TRS. Artículos grandes: muéstralos en el mostrador de la ABF antes de facturar.",
+    "fr": "Saisissez d'abord la demande dans l'app TRS. Gros articles : présentez-les au guichet ABF avant l'enregistrement.",
+    "he": "מלאו קודם את הבקשה באפליקציית TRS. מוצרים גדולים: הציגו אותם בדלפק ABF לפני הצ'ק-אין.",
+    "it": "Inserisci prima la richiesta nell'app TRS. Merce ingombrante: mostrala al banco ABF prima del check-in.",
+    "pt": "Registre o pedido primeiro no app TRS. Itens grandes: mostre-os no balcão da ABF antes do check-in.",
+    "ru": "Сначала оформите заявку в приложении TRS. Крупные покупки покажите на стойке ABF до регистрации."
+   },
+   "sources": [
+    {
+     "name": "Australian Border Force",
+     "url": "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme/trs-common-questions"
+    },
+    {
+     "name": "Sydney Airport",
+     "url": "https://sydneyairport.com.au/info-sheet/tourist-refund-scheme-article"
+    }
+   ]
+  },
+  "IE": {
+   "verified": true,
+   "validation": {
+    "method": "operator"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "DUB",
+     "name": "Dublin",
+     "refundDesk": "airside",
+     "operators": [
+      "Planet",
+      "Fexco",
+      "Global Blue"
+     ],
+     "url": "https://www.dublinairport.com/at-the-airport/facilities/vat-refunds-tax-free-shopping"
+    },
+    {
+     "iata": "SNN",
+     "name": "Shannon"
+    },
+    {
+     "iata": "ORK",
+     "name": "Cork"
+    },
+    {
+     "iata": "NOC",
+     "name": "Ireland West Knock"
+    }
+   ],
+   "note": {
+    "en": "A customs stamp is needed only for goods of EUR 2,000 or more.",
+    "de": "Ein Zollstempel ist nur für Waren ab 2.000 EUR nötig.",
+    "es": "Solo se necesita sello de aduana para artículos de 2.000 EUR o más.",
+    "fr": "Le tampon douanier n'est requis que pour les articles de 2 000 EUR ou plus.",
+    "he": "חותמת מכס נדרשת רק למוצרים בשווי 2,000 אירו ומעלה.",
+    "it": "Il timbro doganale serve solo per merci da 2.000 EUR in su.",
+    "pt": "O carimbo da alfândega só é necessário para produtos de 2.000 EUR ou mais.",
+    "ru": "Штамп таможни нужен только для покупок от 2000 EUR."
+   },
+   "sources": [
+    {
+     "name": "Dublin Airport",
+     "url": "https://www.dublinairport.com/at-the-airport/facilities/vat-refunds-tax-free-shopping"
+    }
+   ]
+  },
+  "FR": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk",
+    "system": "PABLO"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "CDG",
+     "name": "Paris Charles de Gaulle",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "url": "https://www.douane.gouv.fr/en/fiche/tax-exemption-france-tourists-pablo"
+    },
+    {
+     "iata": "ORY",
+     "name": "Paris Orly",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "url": "https://www.douane.gouv.fr/en/fiche/tax-exemption-france-tourists-pablo"
+    },
+    {
+     "iata": "NCE",
+     "name": "Nice",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "Global Exchange"
+     ],
+     "url": "https://www.nice.aeroport.fr/en/guide/tax-refunds-customs"
+    },
+    {
+     "iata": "LYS",
+     "name": "Lyon",
+     "validate": "landside",
+     "refundDesk": "both",
+     "operators": [
+      "Global Cash"
+     ],
+     "url": "https://www.lyonaeroports.com/en/services/tax-free-shopping"
+    },
+    {
+     "iata": "MRS",
+     "name": "Marseille"
+    },
+    {
+     "iata": "TLS",
+     "name": "Toulouse"
+    },
+    {
+     "iata": "BOD",
+     "name": "Bordeaux"
+    },
+    {
+     "iata": "NTE",
+     "name": "Nantes"
+    }
+   ],
+   "sources": [
+    {
+     "name": "French Customs (PABLO)",
+     "url": "https://www.douane.gouv.fr/en/fiche/tax-exemption-france-tourists-pablo"
+    }
+   ]
+  },
+  "ES": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk",
+    "system": "DIVA"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "MAD",
+     "name": "Madrid",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Exchange"
+     ],
+     "url": "https://www.aena.es/en/adolfo-suarez-madrid-barajas/airport-services/categories-and-terminals/vat-refund.html"
+    },
+    {
+     "iata": "BCN",
+     "name": "Barcelona",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Exchange"
+     ],
+     "url": "https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/categories-and-terminals/vat-refund.html"
+    },
+    {
+     "iata": "AGP",
+     "name": "Málaga",
+     "url": "https://www.aena.es/en/malaga-costa-del-sol/airport-services/categories/vat-refund.html"
+    },
+    {
+     "iata": "PMI",
+     "name": "Palma de Mallorca",
+     "refundDesk": "both",
+     "operators": [
+      "Best and Fast Change"
+     ],
+     "url": "https://www.aena.es/en/palma-de-mallorca/airport-services/categories/vat-refund.html"
+    },
+    {
+     "iata": "ALC",
+     "name": "Alicante",
+     "url": "https://www.aena.es/en/alicante-elche-miguel-hernandez/airport-services/categories/vat-refund.html"
+    },
+    {
+     "iata": "VLC",
+     "name": "Valencia",
+     "url": "https://www.aena.es/en/valencia/airports-services/categories/vat-refund.html"
+    },
+    {
+     "iata": "SVQ",
+     "name": "Seville"
+    },
+    {
+     "iata": "BIO",
+     "name": "Bilbao"
+    },
+    {
+     "iata": "IBZ",
+     "name": "Ibiza"
+    },
+    {
+     "iata": "MAH",
+     "name": "Menorca"
+    },
+    {
+     "iata": "SCQ",
+     "name": "Santiago de Compostela"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Aena",
+     "url": "https://www.aena.es/en/passengers/baggage-controls/customs-vat-refund/vat-refund.html"
+    }
+   ]
+  },
+  "IT": {
+   "verified": true,
+   "validation": {
+    "method": "customs",
+    "system": "OTELLO"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "FCO",
+     "name": "Rome Fiumicino",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "Tax Refund"
+     ],
+     "url": "https://www.adr.it/en/web/aeroporti-di-roma-en/pax-fco-immigration-and-customs"
+    },
+    {
+     "iata": "MXP",
+     "name": "Milan Malpensa",
+     "validate": "both",
+     "refundDesk": "landside",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "Tax Refund"
+     ],
+     "url": "https://milanomalpensa-airport.com/en/airport/banks-exchanges-vat"
+    },
+    {
+     "iata": "VCE",
+     "name": "Venice",
+     "url": "https://www.veniceairport.it/shop-and-food/rimborso-iva.html"
+    },
+    {
+     "iata": "LIN",
+     "name": "Milan Linate",
+     "validate": "landside",
+     "refundDesk": "both",
+     "url": "https://www.milanolinate-airport.com/en/airport/bank-exchange-vat-refund"
+    },
+    {
+     "iata": "BGY",
+     "name": "Milan Bergamo",
+     "refundDesk": "both",
+     "operators": [
+      "Forexchange"
+     ],
+     "url": "https://www.milanbergamoairport.it/en/vat-refund/"
+    },
+    {
+     "iata": "NAP",
+     "name": "Naples",
+     "refundDesk": "airside",
+     "operators": [
+      "ForexChange"
+     ],
+     "url": "https://www.aeroportodinapoli.it/en/w/forex-change-tax-refund"
+    },
+    {
+     "iata": "BLQ",
+     "name": "Bologna"
+    },
+    {
+     "iata": "FLR",
+     "name": "Florence"
+    },
+    {
+     "iata": "PSA",
+     "name": "Pisa"
+    },
+    {
+     "iata": "CTA",
+     "name": "Catania"
+    },
+    {
+     "iata": "PMO",
+     "name": "Palermo"
+    },
+    {
+     "iata": "TRN",
+     "name": "Turin"
+    },
+    {
+     "iata": "BRI",
+     "name": "Bari"
+    },
+    {
+     "iata": "VRN",
+     "name": "Verona"
+    },
+    {
+     "iata": "CAG",
+     "name": "Cagliari"
+    },
+    {
+     "iata": "OLB",
+     "name": "Olbia"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Aeroporti di Roma",
+     "url": "https://www.adr.it/en/web/aeroporti-di-roma-en/pax-fco-immigration-and-customs"
+    },
+    {
+     "name": "Italian Customs (OTELLO)",
+     "url": "https://adm.gov.it/portale/ee/citizen/otello-english-version/the-procedure"
+    }
+   ]
+  },
+  "TR": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "IST",
+     "name": "Istanbul",
+     "validate": "both",
+     "refundDesk": "airside",
+     "operators": [
+      "Global Exchange"
+     ],
+     "url": "https://www.istairport.com/en/services/discover/airport-facilities/tax-refunds",
+     "note": {
+      "en": "Checked bags: after check-in, at the customs desk at rows G3–G5 (Turkish Airlines) or K25–K27.",
+      "de": "Aufgegebenes Gepäck: nach dem Check-in am Zollschalter bei Reihe G3–G5 (Turkish Airlines) oder K25–K27.",
+      "es": "Equipaje facturado: tras facturar, en el mostrador de aduanas de las filas G3–G5 (Turkish Airlines) o K25–K27.",
+      "fr": "Bagages en soute : après l'enregistrement, au guichet des douanes des rangées G3–G5 (Turkish Airlines) ou K25–K27.",
+      "he": "מזוודות לבטן המטוס: אחרי הצ'ק-אין, בדלפק המכס בשורות G3–G5 (טורקיש איירליינס) או K25–K27.",
+      "it": "Bagaglio da stiva: dopo il check-in, al banco doganale delle file G3–G5 (Turkish Airlines) o K25–K27.",
+      "pt": "Bagagem despachada: após o check-in, no balcão da alfândega das filas G3–G5 (Turkish Airlines) ou K25–K27.",
+      "ru": "Сдаваемый багаж: после регистрации, у таможенной стойки в рядах G3–G5 (Turkish Airlines) или K25–K27."
+     }
+    },
+    {
+     "iata": "SAW",
+     "name": "Istanbul Sabiha Gökçen"
+    },
+    {
+     "iata": "AYT",
+     "name": "Antalya",
+     "operators": [
+      "Global Blue"
+     ],
+     "url": "https://www.antalya-airport.aero/passengers-visitors/services/tax-refund"
+    },
+    {
+     "iata": "ESB",
+     "name": "Ankara Esenboğa"
+    },
+    {
+     "iata": "ADB",
+     "name": "İzmir"
+    },
+    {
+     "iata": "DLM",
+     "name": "Dalaman"
+    },
+    {
+     "iata": "BJV",
+     "name": "Bodrum"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Istanbul Airport",
+     "url": "https://www.istairport.com/en/services/discover/airport-facilities/tax-refunds"
+    }
+   ]
+  },
+  "DE": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "FRA",
+     "name": "Frankfurt",
+     "validate": "both",
+     "operators": [
+      "Global Blue",
+      "Planet"
+     ],
+     "url": "https://www.frankfurt-airport.com/en/at-the-airport/facilities-services/vat-refund.html",
+     "note": {
+      "en": "Checked bags: tell check-in staff. The bag gets a label and you take it to customs.",
+      "de": "Aufgegebenes Gepäck: beim Check-in Bescheid geben. Der Koffer bekommt ein Etikett und Sie bringen ihn zum Zoll.",
+      "es": "Equipaje facturado: avisa en el mostrador. La maleta recibe una etiqueta y la llevas a la aduana.",
+      "fr": "Bagages en soute : prévenez l'enregistrement. Le bagage reçoit une étiquette et vous le présentez à la douane.",
+      "he": "מזוודה לבטן המטוס: יש לעדכן בדלפק הצ'ק-אין. המזוודה מקבלת תווית ואתם מביאים אותה למכס.",
+      "it": "Bagaglio da stiva: avvisa al check-in. La valigia riceve un'etichetta e la porti alla dogana.",
+      "pt": "Bagagem despachada: avise no check-in. A mala recebe uma etiqueta e você a leva à alfândega.",
+      "ru": "Сдаваемый багаж: предупредите на регистрации. На чемодан наклеят бирку, и вы отнесёте его на таможню."
+     }
+    },
+    {
+     "iata": "MUC",
+     "name": "Munich",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "Innova",
+      "Travelex"
+     ],
+     "url": "https://www.munich-airport.de/global-blue-532384"
+    },
+    {
+     "iata": "BER",
+     "name": "Berlin",
+     "validate": "both",
+     "operators": [
+      "Global Blue",
+      "Travelex"
+     ],
+     "url": "https://ber.berlin-airport.de/en/flying/controls/customs-check.html",
+     "note": {
+      "en": "Checked bags: tell check-in staff. The bag gets a label and you take it to customs.",
+      "de": "Aufgegebenes Gepäck: beim Check-in Bescheid geben. Der Koffer bekommt ein Etikett und Sie bringen ihn zum Zoll.",
+      "es": "Equipaje facturado: avisa en el mostrador. La maleta recibe una etiqueta y la llevas a la aduana.",
+      "fr": "Bagages en soute : prévenez l'enregistrement. Le bagage reçoit une étiquette et vous le présentez à la douane.",
+      "he": "מזוודה לבטן המטוס: יש לעדכן בדלפק הצ'ק-אין. המזוודה מקבלת תווית ואתם מביאים אותה למכס.",
+      "it": "Bagaglio da stiva: avvisa al check-in. La valigia riceve un'etichetta e la porti alla dogana.",
+      "pt": "Bagagem despachada: avise no check-in. A mala recebe uma etiqueta e você a leva à alfândega.",
+      "ru": "Сдаваемый багаж: предупредите на регистрации. На чемодан наклеят бирку, и вы отнесёте его на таможню."
+     }
+    },
+    {
+     "iata": "DUS",
+     "name": "Düsseldorf",
+     "validate": "both",
+     "operators": [
+      "Change Group"
+     ],
+     "url": "https://www.dus.com/en/inform/airport-a-z/tax-refund"
+    },
+    {
+     "iata": "HAM",
+     "name": "Hamburg",
+     "validate": "both",
+     "url": "https://www.hamburg-airport.de/en/shop-dine/cash-exchange-taxfree/tax-refund-easy-vat-refunds-94782"
+    },
+    {
+     "iata": "STR",
+     "name": "Stuttgart",
+     "validate": "landside",
+     "operators": [
+      "Reisebank"
+     ],
+     "url": "https://www.stuttgart-airport.com/en/travellers-visitors/services-support/contact-and-faq/faq"
+    },
+    {
+     "iata": "CGN",
+     "name": "Cologne Bonn"
+    },
+    {
+     "iata": "HAJ",
+     "name": "Hanover"
+    },
+    {
+     "iata": "NUE",
+     "name": "Nuremberg"
+    },
+    {
+     "iata": "LEJ",
+     "name": "Leipzig/Halle"
+    },
+    {
+     "iata": "DRS",
+     "name": "Dresden"
+    },
+    {
+     "iata": "BRE",
+     "name": "Bremen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Frankfurt Airport",
+     "url": "https://www.frankfurt-airport.com/en/at-the-airport/facilities-services/vat-refund.html"
+    },
+    {
+     "name": "BER Airport",
+     "url": "https://ber.berlin-airport.de/en/flying/controls/customs-check.html"
+    },
+    {
+     "name": "Munich Airport",
+     "url": "https://www.munich-airport.de/global-blue-532384"
+    }
+   ]
+  },
+  "GR": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "ATH",
+     "name": "Athens",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "Global Blue",
+      "Planet"
+     ],
+     "url": "https://www.aia.gr/traveler/travellers-info/VAT-refund"
+    },
+    {
+     "iata": "HER",
+     "name": "Heraklion"
+    },
+    {
+     "iata": "SKG",
+     "name": "Thessaloniki"
+    },
+    {
+     "iata": "RHO",
+     "name": "Rhodes"
+    },
+    {
+     "iata": "CFU",
+     "name": "Corfu"
+    },
+    {
+     "iata": "CHQ",
+     "name": "Chania"
+    },
+    {
+     "iata": "JTR",
+     "name": "Santorini"
+    },
+    {
+     "iata": "JMK",
+     "name": "Mykonos"
+    },
+    {
+     "iata": "KGS",
+     "name": "Kos"
+    },
+    {
+     "iata": "ZTH",
+     "name": "Zakynthos"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Athens International Airport",
+     "url": "https://www.aia.gr/traveler/travellers-info/VAT-refund"
+    }
+   ]
+  },
+  "AT": {
+   "verified": true,
+   "validation": {
+    "method": "app",
+    "system": "DEV"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "VIE",
+     "name": "Vienna",
+     "validate": "both",
+     "operators": [
+      "Interchange"
+     ],
+     "url": "https://viennaairport.com/en/vat-refund"
+    },
+    {
+     "iata": "SZG",
+     "name": "Salzburg"
+    },
+    {
+     "iata": "INN",
+     "name": "Innsbruck"
+    },
+    {
+     "iata": "GRZ",
+     "name": "Graz"
+    },
+    {
+     "iata": "LNZ",
+     "name": "Linz"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Vienna Airport",
+     "url": "https://viennaairport.com/en/vat-refund"
+    },
+    {
+     "name": "Austrian Ministry of Finance",
+     "url": "https://bmf.gv.at/en/topics/customs/travellers/vat-refund.html"
+    }
+   ]
+  },
+  "PT": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk",
+    "system": "e-Taxfree"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "LIS",
+     "name": "Lisbon",
+     "validate": "both",
+     "refundDesk": "airside",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "Innova",
+      "Travel Tax Free"
+     ],
+     "url": "https://info.portaldasfinancas.gov.pt/en/tax-information/travellers-and-customs/e-taxfree-vat-refund-for-tourists/"
+    },
+    {
+     "iata": "OPO",
+     "name": "Porto",
+     "url": "https://www.portoairport.pt/en/opo/services-shopping/essential-services/vat-refund"
+    },
+    {
+     "iata": "FAO",
+     "name": "Faro",
+     "url": "https://www.faroairport.pt/en/fao/services-shopping/essential-services/vat-refund"
+    },
+    {
+     "iata": "FNC",
+     "name": "Madeira"
+    },
+    {
+     "iata": "PDL",
+     "name": "Ponta Delgada"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Portuguese Tax Authority (e-Taxfree)",
+     "url": "https://info.portaldasfinancas.gov.pt/en/tax-information/travellers-and-customs/e-taxfree-vat-refund-for-tourists/"
+    }
+   ]
+  },
+  "NL": {
+   "verified": true,
+   "validation": {
+    "method": "app",
+    "system": "NL Customs VAT"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "AMS",
+     "name": "Amsterdam Schiphol",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "Innova"
+     ],
+     "url": "https://www.schiphol.nl/en/at-schiphol/services/tax-refund",
+     "note": {
+      "en": "Validate in the NL Customs VAT app. The customs desk in Departure Hall 3 is the fallback.",
+      "de": "In der App NL Customs VAT validieren. Ersatzweise der Zollschalter in Abflughalle 3.",
+      "es": "Valida en la app NL Customs VAT. Si no funciona, ve al mostrador de aduanas de la sala de salidas 3.",
+      "fr": "Validez dans l'app NL Customs VAT. Sinon, le guichet des douanes du hall de départ 3.",
+      "he": "אמתו באפליקציית NL Customs VAT. חלופה: דלפק המכס באולם היציאות 3.",
+      "it": "Convalida nell'app NL Customs VAT. In alternativa, il banco doganale nella sala partenze 3.",
+      "pt": "Valide no app NL Customs VAT. Alternativa: o balcão da alfândega no saguão de partidas 3.",
+      "ru": "Подтвердите в приложении NL Customs VAT. Запасной вариант: таможенная стойка в зале вылета 3."
+     }
+    },
+    {
+     "iata": "EIN",
+     "name": "Eindhoven"
+    },
+    {
+     "iata": "RTM",
+     "name": "Rotterdam The Hague"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Schiphol",
+     "url": "https://www.schiphol.nl/en/at-schiphol/services/tax-refund"
+    }
+   ]
+  },
+  "PL": {
+   "verified": true,
+   "validation": {
+    "method": "customs",
+    "system": "TAX FREE PL"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "KRK",
+     "name": "Kraków",
+     "refundDesk": "landside",
+     "operators": [
+      "Global Blue",
+      "Interchange"
+     ],
+     "url": "https://krakowairport.pl/en/passenger/travel/shopping/tax-refund"
+    },
+    {
+     "iata": "WAW",
+     "name": "Warsaw Chopin"
+    },
+    {
+     "iata": "GDN",
+     "name": "Gdańsk"
+    },
+    {
+     "iata": "WRO",
+     "name": "Wrocław"
+    },
+    {
+     "iata": "KTW",
+     "name": "Katowice"
+    },
+    {
+     "iata": "POZ",
+     "name": "Poznań"
+    },
+    {
+     "iata": "RZE",
+     "name": "Rzeszów"
+    }
+   ],
+   "sources": [
+    {
+     "name": "PUESC (Polish Customs)",
+     "url": "https://puesc.gov.pl/en/uslugi/tax-free-informacja-dla-podroznych"
+    },
+    {
+     "name": "Kraków Airport",
+     "url": "https://krakowairport.pl/en/passenger/travel/shopping/tax-refund"
+    }
+   ]
+  },
+  "HR": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "app",
+    "mail"
+   ],
+   "airports": [
+    {
+     "iata": "ZAG",
+     "name": "Zagreb",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "Global Blue"
+     ],
+     "url": "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/tax-free-refund/1076",
+     "note": {
+      "en": "Refunds are paid at the SonusArt shop in Schengen departures. Outside its hours, use the Global Blue app.",
+      "de": "Ausgezahlt wird im SonusArt-Shop im Schengen-Abflugbereich. Außerhalb der Öffnungszeiten die Global-Blue-App nutzen.",
+      "es": "El reembolso se paga en la tienda SonusArt de salidas Schengen. Fuera de su horario, usa la app de Global Blue.",
+      "fr": "Le remboursement se fait à la boutique SonusArt, départs Schengen. En dehors de ses horaires, utilisez l'app Global Blue.",
+      "he": "ההחזר משולם בחנות SonusArt באזור היציאות של שנגן. מחוץ לשעות הפעילות, השתמשו באפליקציית Global Blue.",
+      "it": "Il rimborso si ritira al negozio SonusArt nelle partenze Schengen. Fuori orario, usa l'app Global Blue.",
+      "pt": "O reembolso é pago na loja SonusArt nas partidas Schengen. Fora do horário, use o app da Global Blue.",
+      "ru": "Возврат выдают в магазине SonusArt в шенгенской зоне вылета. В нерабочее время используйте приложение Global Blue."
+     }
+    },
+    {
+     "iata": "DBV",
+     "name": "Dubrovnik"
+    },
+    {
+     "iata": "SPU",
+     "name": "Split",
+     "validate": "landside",
+     "url": "https://www.split-airport.hr/tax-refund/"
+    },
+    {
+     "iata": "PUY",
+     "name": "Pula"
+    },
+    {
+     "iata": "ZAD",
+     "name": "Zadar"
+    },
+    {
+     "iata": "RJK",
+     "name": "Rijeka"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Zagreb Airport",
+     "url": "https://www.zagreb-airport.hr/en/passengers/at-the-airport/facilities-services/tax-free-refund/1076"
+    },
+    {
+     "name": "Croatian Customs",
+     "url": "https://carina.gov.hr/featured/information-for-passengers-natural-persons/exemption-from-vat-on-an-export-of-goods/6746"
+    }
+   ]
+  },
+  "CZ": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "PRG",
+     "name": "Prague",
+     "validate": "landside",
+     "refundDesk": "landside",
+     "operators": [
+      "Interchange"
+     ],
+     "url": "https://www.prg.aero/en/vat",
+     "note": {
+      "en": "Keep the goods in your hand luggage: customs may want to see them.",
+      "de": "Waren im Handgepäck behalten: Der Zoll kann sie sehen wollen.",
+      "es": "Lleva los artículos en el equipaje de mano: la aduana puede pedir verlos.",
+      "fr": "Gardez les articles en bagage cabine : la douane peut demander à les voir.",
+      "he": "השאירו את המוצרים בתיק היד: המכס עשוי לבקש לראות אותם.",
+      "it": "Tieni la merce nel bagaglio a mano: la dogana può chiedere di vederla.",
+      "pt": "Leve os produtos na bagagem de mão: a alfândega pode pedir para vê-los.",
+      "ru": "Держите покупки в ручной клади: таможня может попросить их показать."
+     }
+    },
+    {
+     "iata": "BRQ",
+     "name": "Brno"
+    },
+    {
+     "iata": "OSR",
+     "name": "Ostrava"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Prague Airport",
+     "url": "https://www.prg.aero/en/vat"
+    }
+   ]
+  },
+  "CH": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "ZRH",
+     "name": "Zurich",
+     "validate": "both",
+     "refundDesk": "airside",
+     "operators": [
+      "Global Blue",
+      "Travelex"
+     ],
+     "url": "https://www.flughafen-zuerich.ch/en/passengers/practical/services/services-for-travellers/value-added-tax"
+    },
+    {
+     "iata": "GVA",
+     "name": "Geneva",
+     "operators": [
+      "Change Helvetic"
+     ],
+     "url": "https://www.gva.ch/en/passengers/travel-preparation/at-the-airport/tax-refund-reclaim-vat"
+    },
+    {
+     "iata": "BSL",
+     "name": "Basel EuroAirport"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Zurich Airport",
+     "url": "https://www.flughafen-zuerich.ch/en/passengers/practical/services/services-for-travellers/value-added-tax"
+    }
+   ]
+  },
+  "DK": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "CPH",
+     "name": "Copenhagen",
+     "operators": [
+      "Global Blue",
+      "Planet"
+     ],
+     "url": "https://www.cph.dk/en/shopping-dining/shopping-options/customs-regulations-vat-refunds"
+    },
+    {
+     "iata": "BLL",
+     "name": "Billund"
+    },
+    {
+     "iata": "AAL",
+     "name": "Aalborg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Copenhagen Airport",
+     "url": "https://www.cph.dk/en/shopping-dining/shopping-options/customs-regulations-vat-refunds"
+    },
+    {
+     "name": "Danish Customs",
+     "url": "https://toldst.dk/en-us/individuals/vat-refunds"
+    }
+   ]
+  },
+  "HU": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk"
+   },
+   "refund": [
+    "card",
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "BUD",
+     "name": "Budapest",
+     "operators": [
+      "Global Blue"
+     ],
+     "url": "https://nav.gov.hu/en/intormation_on_customs_matters/travel-guides---faq/english/vat-refunds-for-foreign-travellers"
+    },
+    {
+     "iata": "DEB",
+     "name": "Debrecen"
+    }
+   ],
+   "sources": [
+    {
+     "name": "NAV (Hungarian Tax and Customs Administration)",
+     "url": "https://nav.gov.hu/en/intormation_on_customs_matters/travel-guides---faq/english/vat-refunds-for-foreign-travellers"
+    }
+   ]
+  },
+  "SE": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "ARN",
+     "name": "Stockholm Arlanda",
+     "validate": "landside",
+     "operators": [
+      "Global Blue"
+     ],
+     "url": "https://www.swedavia.com/arlanda/service/global-blue-vat-refund2"
+    },
+    {
+     "iata": "GOT",
+     "name": "Gothenburg"
+    },
+    {
+     "iata": "MMX",
+     "name": "Malmö"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Swedish Customs",
+     "url": "https://www.tullverket.se/en/startpage/private/travelling/bringinggoodswhentravelling/taxfreeshoppinginsweden/stegforsteg/wheretogetyourstamp.4.4776b304199f1ed58cc40762.html"
+    }
+   ]
+  },
+  "BE": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "mail",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "BRU",
+     "name": "Brussels",
+     "validate": "both",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "Innova"
+     ],
+     "url": "https://www.brusselsairport.be/en/passenger/travel-planner/vat-refund/",
+     "note": {
+      "en": "Drop the stamped form in the mailbox at the currency exchange office.",
+      "de": "Das abgestempelte Formular in den Briefkasten bei der Wechselstube werfen.",
+      "es": "Deposita el formulario sellado en el buzón de la oficina de cambio.",
+      "fr": "Déposez le bordereau tamponné dans la boîte aux lettres du bureau de change.",
+      "he": "הכניסו את הטופס החתום לתיבת הדואר בעמדת החלפת המטבע.",
+      "it": "Imbuca il modulo timbrato nella cassetta del cambio valute.",
+      "pt": "Deposite o formulário carimbado na caixa de correio da casa de câmbio.",
+      "ru": "Опустите проштампованную форму в ящик у пункта обмена валюты."
+     }
+    },
+    {
+     "iata": "CRL",
+     "name": "Brussels South Charleroi"
+    },
+    {
+     "iata": "LGG",
+     "name": "Liège"
+    },
+    {
+     "iata": "ANR",
+     "name": "Antwerp"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Brussels Airport",
+     "url": "https://www.brusselsairport.be/en/passenger/travel-planner/vat-refund/"
+    }
+   ]
+  },
+  "NO": {
+   "verified": true,
+   "validation": {
+    "method": "operator"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "OSL",
+     "name": "Oslo",
+     "validate": "landside",
+     "refundDesk": "landside",
+     "operators": [
+      "Global Blue",
+      "Planet",
+      "PIE VAT"
+     ],
+     "url": "https://avinor.no/en/airport/oslo-airport/plan-your-trip/tax-refund"
+    },
+    {
+     "iata": "BGO",
+     "name": "Bergen"
+    },
+    {
+     "iata": "SVG",
+     "name": "Stavanger"
+    },
+    {
+     "iata": "TRD",
+     "name": "Trondheim"
+    }
+   ],
+   "note": {
+    "en": "No customs stamp: the refund desk checks the goods, so don't check them in first.",
+    "de": "Kein Zollstempel: Der Erstattungsschalter prüft die Waren, also nicht vorher einchecken.",
+    "es": "Sin sello de aduana: el mostrador de reembolso revisa los artículos, así que no los factures antes.",
+    "fr": "Pas de tampon douanier : le guichet de remboursement contrôle les articles, ne les enregistrez donc pas avant.",
+    "he": "אין חותמת מכס: דלפק ההחזר בודק את המוצרים, לכן אל תשלחו אותם לבטן המטוס לפני כן.",
+    "it": "Nessun timbro doganale: lo sportello rimborsi controlla la merce, quindi non imbarcarla prima.",
+    "pt": "Sem carimbo da alfândega: o balcão de reembolso confere os produtos, então não os despache antes.",
+    "ru": "Таможенный штамп не нужен: стойка возврата проверяет покупки, поэтому не сдавайте их в багаж заранее."
+   },
+   "sources": [
+    {
+     "name": "Avinor",
+     "url": "https://avinor.no/en/airport/oslo-airport/plan-your-trip/tax-refund"
+    }
+   ]
+  },
+  "CN": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "PVG",
+     "name": "Shanghai Pudong",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "Bank of China",
+      "China Construction Bank",
+      "Bank of Communications"
+     ],
+     "url": "https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/687f0e5efeb0461780c458f88c6eaaf1.html"
+    },
+    {
+     "iata": "PEK",
+     "name": "Beijing Capital"
+    },
+    {
+     "iata": "PKX",
+     "name": "Beijing Daxing"
+    },
+    {
+     "iata": "SHA",
+     "name": "Shanghai Hongqiao"
+    },
+    {
+     "iata": "CAN",
+     "name": "Guangzhou"
+    },
+    {
+     "iata": "SZX",
+     "name": "Shenzhen",
+     "refundDesk": "airside",
+     "url": "https://www.szft.gov.cn/en/news/news/content/post_12962271.html"
+    },
+    {
+     "iata": "TFU",
+     "name": "Chengdu Tianfu"
+    },
+    {
+     "iata": "CKG",
+     "name": "Chongqing"
+    },
+    {
+     "iata": "XIY",
+     "name": "Xi'an"
+    },
+    {
+     "iata": "KMG",
+     "name": "Kunming"
+    },
+    {
+     "iata": "HGH",
+     "name": "Hangzhou"
+    },
+    {
+     "iata": "XMN",
+     "name": "Xiamen"
+    },
+    {
+     "iata": "TAO",
+     "name": "Qingdao"
+    },
+    {
+     "iata": "NKG",
+     "name": "Nanjing"
+    },
+    {
+     "iata": "WUH",
+     "name": "Wuhan"
+    },
+    {
+     "iata": "SYX",
+     "name": "Sanya"
+    },
+    {
+     "iata": "HAK",
+     "name": "Haikou"
+    },
+    {
+     "iata": "TSN",
+     "name": "Tianjin"
+    },
+    {
+     "iata": "DLC",
+     "name": "Dalian"
+    },
+    {
+     "iata": "SHE",
+     "name": "Shenyang"
+    },
+    {
+     "iata": "CSX",
+     "name": "Changsha"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Shanghai government",
+     "url": "https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/687f0e5efeb0461780c458f88c6eaaf1.html"
+    }
+   ]
+  },
+  "JP": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk"
+   },
+   "refund": [
+    "card",
+    "app",
+    "bank",
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "NRT",
+     "name": "Tokyo Narita",
+     "validate": "landside",
+     "url": "https://www.narita-airport.jp/en/news/refund/"
+    },
+    {
+     "iata": "HND",
+     "name": "Tokyo Haneda",
+     "validate": "landside",
+     "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00027.html"
+    },
+    {
+     "iata": "KIX",
+     "name": "Osaka Kansai",
+     "validate": "landside",
+     "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00027.html"
+    },
+    {
+     "iata": "NGO",
+     "name": "Nagoya Chubu Centrair",
+     "validate": "landside",
+     "url": "https://www.centrair.jp/en/taxrefund/index.html"
+    },
+    {
+     "iata": "FUK",
+     "name": "Fukuoka",
+     "validate": "landside",
+     "operators": [
+      "Cash Japan"
+     ],
+     "url": "https://www.fukuoka-airport.jp/en/taxrefund.html"
+    },
+    {
+     "iata": "CTS",
+     "name": "Sapporo New Chitose"
+    },
+    {
+     "iata": "OKA",
+     "name": "Okinawa Naha"
+    }
+   ],
+   "note": {
+    "en": "Pay the tax in the shop. Before check-in, confirm the goods at a customs terminal or in Visit Japan Web. The refund comes by the method you chose in the shop.",
+    "de": "Steuer im Geschäft zahlen. Vor dem Check-in die Waren an einem Zollterminal oder in Visit Japan Web bestätigen. Die Erstattung kommt auf dem im Geschäft gewählten Weg.",
+    "es": "Pagas el impuesto en la tienda. Antes de facturar, confirma los artículos en un terminal de aduanas o en Visit Japan Web. El reembolso llega por el método elegido en la tienda.",
+    "fr": "Vous payez la taxe en magasin. Avant l'enregistrement, confirmez les articles sur une borne douanière ou dans Visit Japan Web. Le remboursement arrive par le moyen choisi en magasin.",
+    "he": "משלמים את המס בחנות. לפני הצ'ק-אין מאשרים את המוצרים במסוף מכס או ב-Visit Japan Web. ההחזר מגיע בדרך שבחרתם בחנות.",
+    "it": "Paghi l'imposta in negozio. Prima del check-in conferma la merce a un terminale doganale o su Visit Japan Web. Il rimborso arriva con il metodo scelto in negozio.",
+    "pt": "Você paga o imposto na loja. Antes do check-in, confirme os produtos num terminal da alfândega ou no Visit Japan Web. O reembolso chega pelo método escolhido na loja.",
+    "ru": "Налог платится в магазине. До регистрации подтвердите покупки в таможенном терминале или в Visit Japan Web. Возврат придёт способом, выбранным в магазине."
+   },
+   "sources": [
+    {
+     "name": "Japan Tourism Agency",
+     "url": "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00027.html"
+    }
+   ]
+  },
+  "TH": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "BKK",
+     "name": "Bangkok Suvarnabhumi",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "VAT Refund Office"
+     ],
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/43"
+    },
+    {
+     "iata": "DMK",
+     "name": "Bangkok Don Mueang",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "VAT Refund Office"
+     ],
+     "url": "https://donmueang.airportthai.co.th/service/facility/detail/44"
+    },
+    {
+     "iata": "HKT",
+     "name": "Phuket",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "VAT Refund Office"
+     ],
+     "url": "https://phuket.airportthai.co.th/service/facility/detail/270"
+    },
+    {
+     "iata": "CNX",
+     "name": "Chiang Mai",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "operators": [
+      "VAT Refund Office"
+     ],
+     "url": "https://chiangmai.airportthai.co.th/service/facility/detail/982"
+    },
+    {
+     "iata": "HDY",
+     "name": "Hat Yai"
+    },
+    {
+     "iata": "USM",
+     "name": "Koh Samui"
+    },
+    {
+     "iata": "KBV",
+     "name": "Krabi"
+    },
+    {
+     "iata": "CEI",
+     "name": "Chiang Rai"
+    },
+    {
+     "iata": "UTP",
+     "name": "U-Tapao"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Suvarnabhumi Airport",
+     "url": "https://suvarnabhumi.airportthai.co.th/service/facility/detail/43"
+    },
+    {
+     "name": "Thai Revenue Department",
+     "url": "https://rd.go.th/english/56338.html"
+    }
+   ]
+  },
+  "VN": {
+   "verified": false,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "SGN",
+     "name": "Ho Chi Minh City Tan Son Nhat",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "url": "https://www.trip.com/guide/info/vietnam-tax-refund.html"
+    },
+    {
+     "iata": "HAN",
+     "name": "Hanoi Noi Bai",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "url": "https://www.trip.com/guide/info/vietnam-tax-refund.html"
+    },
+    {
+     "iata": "DAD",
+     "name": "Da Nang"
+    },
+    {
+     "iata": "CXR",
+     "name": "Nha Trang Cam Ranh"
+    },
+    {
+     "iata": "PQC",
+     "name": "Phu Quoc"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Trip.com guide (2026)",
+     "url": "https://www.trip.com/guide/info/vietnam-tax-refund.html"
+    }
+   ]
+  },
+  "KR": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "ICN",
+     "name": "Seoul Incheon",
+     "validate": "landside",
+     "refundDesk": "airside",
+     "url": "https://airport.kr/ap_lp/en/dep/process/vacref/vacref.do"
+    },
+    {
+     "iata": "GMP",
+     "name": "Seoul Gimpo"
+    },
+    {
+     "iata": "PUS",
+     "name": "Busan Gimhae"
+    },
+    {
+     "iata": "CJU",
+     "name": "Jeju"
+    },
+    {
+     "iata": "TAE",
+     "name": "Daegu"
+    },
+    {
+     "iata": "CJJ",
+     "name": "Cheongju"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Incheon Airport",
+     "url": "https://airport.kr/ap_lp/en/dep/process/vacref/vacref.do"
+    }
+   ]
+  },
+  "MX": {
+   "verified": false,
+   "validation": {
+    "method": "operator"
+   },
+   "refund": [
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "MEX",
+     "name": "Mexico City"
+    },
+    {
+     "iata": "CUN",
+     "name": "Cancún"
+    },
+    {
+     "iata": "GDL",
+     "name": "Guadalajara"
+    },
+    {
+     "iata": "SJD",
+     "name": "Los Cabos"
+    },
+    {
+     "iata": "PVR",
+     "name": "Puerto Vallarta"
+    },
+    {
+     "iata": "MTY",
+     "name": "Monterrey"
+    }
+   ],
+   "note": {
+    "en": "Sources differ on the current rules. Ask at the MoneyBack desk before you check in.",
+    "de": "Die Quellen zu den aktuellen Regeln weichen ab. Vor dem Check-in am MoneyBack-Schalter fragen.",
+    "es": "Las fuentes no coinciden sobre las reglas actuales. Pregunta en el mostrador de MoneyBack antes de facturar.",
+    "fr": "Les sources divergent sur les règles actuelles. Renseignez-vous au guichet MoneyBack avant l'enregistrement.",
+    "he": "המקורות חלוקים לגבי הכללים העדכניים. שאלו בדלפק MoneyBack לפני הצ'ק-אין.",
+    "it": "Le fonti non concordano sulle regole attuali. Chiedi al banco MoneyBack prima del check-in.",
+    "pt": "As fontes divergem sobre as regras atuais. Pergunte no balcão da MoneyBack antes do check-in.",
+    "ru": "Источники расходятся в текущих правилах. Уточните на стойке MoneyBack до регистрации."
+   },
+   "sources": [
+    {
+     "name": "MoneyBack",
+     "url": "https://www.seatrade-cruise.com/ship-operations/moneyback-opens-more-mexico-offices-catering-to-cruisers"
+    }
+   ]
+  },
+  "AR": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk",
+    "system": "ARCA"
+   },
+   "refund": [
+    "card",
+    "bank",
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "EZE",
+     "name": "Buenos Aires Ezeiza",
+     "url": "https://argentina.travel/en/news/tax-free-in-argentina-a-step-by-step-guide-to-recovering-vat-on-your-purchases"
+    },
+    {
+     "iata": "AEP",
+     "name": "Buenos Aires Aeroparque",
+     "url": "https://argentina.travel/en/news/tax-free-in-argentina-a-step-by-step-guide-to-recovering-vat-on-your-purchases"
+    },
+    {
+     "iata": "COR",
+     "name": "Córdoba"
+    },
+    {
+     "iata": "MDZ",
+     "name": "Mendoza"
+    }
+   ],
+   "note": {
+    "en": "Most travellers are approved on screen. A red channel means showing the goods at the customs counter.",
+    "de": "Meist erfolgt die Freigabe direkt am Bildschirm. Roter Kanal heißt: Waren am Zollschalter zeigen.",
+    "es": "La mayoría se aprueba en pantalla. Canal rojo significa mostrar los artículos en el mostrador de Aduana.",
+    "fr": "La plupart des voyageurs sont validés à l'écran. Le canal rouge impose de montrer les articles à la douane.",
+    "he": "רוב הנוסעים מאושרים על המסך. ערוץ אדום פירושו הצגת המוצרים בדלפק המכס.",
+    "it": "Per la maggior parte l'approvazione arriva a schermo. Il canale rosso richiede di mostrare la merce in dogana.",
+    "pt": "A maioria é aprovada na tela. Canal vermelho significa mostrar os produtos no balcão da Aduana.",
+    "ru": "Обычно одобрение приходит прямо на экране. Красный канал означает показать покупки на таможне."
+   },
+   "sources": [
+    {
+     "name": "argentina.travel",
+     "url": "https://argentina.travel/en/news/tax-free-in-argentina-a-step-by-step-guide-to-recovering-vat-on-your-purchases"
+    },
+    {
+     "name": "ARCA",
+     "url": "https://arca.gob.ar/viajeros/ayuda/devolucion-a-turistas.asp"
+    }
+   ]
+  },
+  "AE": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk"
+   },
+   "refund": [
+    "card",
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "DXB",
+     "name": "Dubai",
+     "validate": "landside",
+     "operators": [
+      "Planet"
+     ],
+     "url": "https://dubaiairports.ae/experiences/shops/details/planet-payment"
+    },
+    {
+     "iata": "AUH",
+     "name": "Abu Dhabi",
+     "validate": "landside",
+     "operators": [
+      "Planet"
+     ],
+     "url": "https://www.zayedinternationalairport.ae/en/AirportInformation/VatRefund"
+    },
+    {
+     "iata": "SHJ",
+     "name": "Sharjah"
+    },
+    {
+     "iata": "DWC",
+     "name": "Dubai World Central"
+    },
+    {
+     "iata": "RKT",
+     "name": "Ras Al Khaimah"
+    }
+   ],
+   "sources": [
+    {
+     "name": "UAE Federal Tax Authority",
+     "url": "https://tax.gov.ae/en/services/tourist.VAT.refunds.aspx"
+    },
+    {
+     "name": "Dubai Airports",
+     "url": "https://dubaiairports.ae/experiences/shops/details/planet-payment"
+    }
+   ]
+  },
+  "MA": {
+   "verified": false,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "CMN",
+     "name": "Casablanca Mohammed V"
+    },
+    {
+     "iata": "RAK",
+     "name": "Marrakesh Menara"
+    },
+    {
+     "iata": "AGA",
+     "name": "Agadir Al Massira"
+    },
+    {
+     "iata": "TNG",
+     "name": "Tangier Ibn Battouta"
+    },
+    {
+     "iata": "FEZ",
+     "name": "Fès–Saïss"
+    },
+    {
+     "iata": "RBA",
+     "name": "Rabat–Salé"
+    }
+   ],
+   "note": {
+    "en": "Have the form stamped by customs before check-in.",
+    "de": "Formular vor dem Check-in vom Zoll abstempeln lassen.",
+    "es": "Haz sellar el formulario en la aduana antes de facturar.",
+    "fr": "Faites tamponner le bordereau par la douane avant l'enregistrement.",
+    "he": "החתימו את הטופס במכס לפני הצ'ק-אין.",
+    "it": "Fai timbrare il modulo in dogana prima del check-in.",
+    "pt": "Carimbe o formulário na alfândega antes do check-in.",
+    "ru": "Поставьте штамп таможни на форму до регистрации."
+   },
+   "sources": [
+    {
+     "name": "Global Blue Morocco (via tax-free rules)",
+     "url": "https://en.bladi.net/morocco-unveils-tax-free-shopping-tourists-000-dirham-threshold-unlocks-vat,116312.html"
+    }
+   ]
+  },
+  "SG": {
+   "verified": true,
+   "validation": {
+    "method": "kiosk",
+    "system": "eTRS"
+   },
+   "refund": [
+    "card",
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "SIN",
+     "name": "Singapore Changi",
+     "validate": "both",
+     "operators": [
+      "Global Tax Free"
+     ],
+     "url": "https://www.customs.gov.sg/at-customs/departing-singapore/tourist-refund-scheme/",
+     "note": {
+      "en": "Checked items: kiosk in the check-in hall. Hand-carried items: kiosk after immigration.",
+      "de": "Aufgegebene Waren: Kiosk in der Check-in-Halle. Handgepäck: Kiosk nach der Passkontrolle.",
+      "es": "Artículos facturados: quiosco en la sala de facturación. Equipaje de mano: quiosco tras inmigración.",
+      "fr": "Articles en soute : borne dans le hall d'enregistrement. En cabine : borne après l'immigration.",
+      "he": "מוצרים בבטן המטוס: קיוסק באולם הצ'ק-אין. מוצרים בתיק היד: קיוסק אחרי ביקורת הגבולות.",
+      "it": "Merce in stiva: chiosco nella sala check-in. A mano: chiosco dopo l'immigrazione.",
+      "pt": "Itens despachados: quiosque no saguão de check-in. Itens de mão: quiosque após a imigração.",
+      "ru": "Покупки в багаже: киоск в зале регистрации. В ручной клади: киоск после паспортного контроля."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "name": "Singapore Customs",
+     "url": "https://www.customs.gov.sg/at-customs/departing-singapore/tourist-refund-scheme/"
+    }
+   ]
+  },
+  "CY": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "LCA",
+     "name": "Larnaca",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Blue",
+      "Planet"
+     ],
+     "url": "https://hermesairports.com/prepare-your-journey/fly-out/vat-tax-refund"
+    },
+    {
+     "iata": "PFO",
+     "name": "Paphos",
+     "validate": "both",
+     "refundDesk": "both",
+     "operators": [
+      "Global Blue",
+      "Planet"
+     ],
+     "url": "https://hermesairports.com/prepare-your-journey/fly-out/vat-tax-refund"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Hermes Airports",
+     "url": "https://hermesairports.com/prepare-your-journey/fly-out/vat-tax-refund"
+    },
+    {
+     "name": "Planet refund locations",
+     "url": "https://taxfree.weareplanet.com/refund-locations?country=cy"
+    }
+   ]
+  },
+  "GE": {
+   "verified": true,
+   "validation": {
+    "method": "customs"
+   },
+   "refund": [
+    "desk"
+   ],
+   "airports": [
+    {
+     "iata": "TBS",
+     "name": "Tbilisi",
+     "url": "https://tbilisiairport.com/en-EN/departures/page/tax-free"
+    },
+    {
+     "iata": "BUS",
+     "name": "Batumi"
+    },
+    {
+     "iata": "KUT",
+     "name": "Kutaisi"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Tbilisi Airport",
+     "url": "https://tbilisiairport.com/en-EN/departures/page/tax-free"
+    }
+   ]
+  },
+  "PH": null,
+  "IS": {
+   "verified": true,
+   "validation": {
+    "method": "operator"
+   },
+   "refund": [
+    "desk",
+    "card"
+   ],
+   "airports": [
+    {
+     "iata": "KEF",
+     "name": "Keflavík",
+     "validate": "landside",
+     "refundDesk": "landside",
+     "operators": [
+      "Prosegur Change"
+     ],
+     "url": "https://kefairport.com/currency-exchange-and-tax-refund",
+     "note": {
+      "en": "No customs stamp: the refund desk checks the goods, so don't check them in first.",
+      "de": "Kein Zollstempel: Der Erstattungsschalter prüft die Waren, also nicht vorher einchecken.",
+      "es": "Sin sello de aduana: el mostrador de reembolso revisa los artículos, así que no los factures antes.",
+      "fr": "Pas de tampon douanier : le guichet de remboursement contrôle les articles, ne les enregistrez donc pas avant.",
+      "he": "אין חותמת מכס: דלפק ההחזר בודק את המוצרים, לכן אל תשלחו אותם לבטן המטוס לפני כן.",
+      "it": "Nessun timbro doganale: lo sportello rimborsi controlla la merce, quindi non imbarcarla prima.",
+      "pt": "Sem carimbo da alfândega: o balcão de reembolso confere os produtos, então não os despache antes.",
+      "ru": "Таможенный штамп не нужен: стойка возврата проверяет покупки, поэтому не сдавайте их в багаж заранее."
+     }
+    }
+   ],
+   "sources": [
+    {
+     "name": "Keflavík Airport",
+     "url": "https://kefairport.com/currency-exchange-and-tax-refund"
+    },
+    {
+     "name": "Iceland Revenue and Customs",
+     "url": "https://www.skatturinn.is/english/individuals/customs-matters/travelling-to-iceland/tax-free-vat-refund/"
+    }
+   ]
+  }
+ }
+}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "minClient": 0,
-  "generatedAt": "2026-12-08T10:08:32.660Z",
+  "generatedAt": "2026-12-22T09:14:41.339Z",
   "files": {
     "countries": {
       "path": "countries.json",
@@ -26,6 +26,12 @@
       "sha256": "5c0b7f268cda5ae4d7e85af9aea9570a8a4e9090d8608a18341e90f1c8b0b15e",
       "bytes": 80971,
       "updatedAt": "2026-12-07T14:08:01.866Z"
+    },
+    "refund-points": {
+      "path": "refund-points.json",
+      "sha256": "ded6c4151473d255b03cb7229d41aa3cf698beff2d402a53d7eb61e8fc7c9349",
+      "bytes": 51554,
+      "updatedAt": "2026-12-22T09:14:41.339Z"
     },
     "tax-free": {
       "path": "tax-free.json",
