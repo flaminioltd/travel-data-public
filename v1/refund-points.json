@@ -78,7 +78,7 @@
    "sources": [
     {
      "name": "Australian Border Force",
-     "url": "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme/trs-common-questions"
+     "url": "https://www.abf.gov.au/entering-and-leaving-australia/tourist-refund-scheme"
     },
     {
      "name": "Sydney Airport",
@@ -523,7 +523,7 @@
       "Global Blue",
       "Travelex"
      ],
-     "url": "https://ber.berlin-airport.de/en/flying/controls/customs-check.html",
+     "url": "https://ber.berlin-airport.de/en/am_flughafen/cafes-shops-service/sgs-poi/525-zoll-t1.html",
      "note": {
       "en": "Checked bags: tell check-in staff. The bag gets a label and you take it to customs.",
       "de": "Aufgegebenes Gepäck: beim Check-in Bescheid geben. Der Koffer bekommt ein Etikett und Sie bringen ihn zum Zoll.",
@@ -591,7 +591,7 @@
     },
     {
      "name": "BER Airport",
-     "url": "https://ber.berlin-airport.de/en/flying/controls/customs-check.html"
+     "url": "https://ber.berlin-airport.de/en/am_flughafen/cafes-shops-service/sgs-poi/525-zoll-t1.html"
     },
     {
      "name": "Munich Airport",
@@ -1247,7 +1247,7 @@
       "China Construction Bank",
       "Bank of Communications"
      ],
-     "url": "https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/687f0e5efeb0461780c458f88c6eaaf1.html"
+     "url": "https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html"
     },
     {
      "iata": "PEK",
@@ -1335,7 +1335,7 @@
    "sources": [
     {
      "name": "Shanghai government",
-     "url": "https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/687f0e5efeb0461780c458f88c6eaaf1.html"
+     "url": "https://english.shanghai.gov.cn/en-Individuals-ShoppingandTaxRefund-Departuretaxrefund/20260813/469b30ac4ff348b8ac3a1259f0e12d23.html"
     }
    ]
   },
