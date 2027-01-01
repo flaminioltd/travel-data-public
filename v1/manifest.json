@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "minClient": 0,
-  "generatedAt": "2027-01-01T19:52:46.200Z",
+  "generatedAt": "2027-01-01T19:53:21.791Z",
   "files": {
     "countries": {
       "path": "countries.json",
@@ -23,9 +23,9 @@
     },
     "holidays": {
       "path": "holidays.json",
-      "sha256": "5c0b7f268cda5ae4d7e85af9aea9570a8a4e9090d8608a18341e90f1c8b0b15e",
-      "bytes": 80971,
-      "updatedAt": "2026-12-07T14:08:01.866Z"
+      "sha256": "0fef8eed3003e4eb473f484c1ecea9f1ea05b1afd62f8a14e38931baaf037c07",
+      "bytes": 80463,
+      "updatedAt": "2027-01-01T19:53:21.791Z"
     },
     "refund-points": {
       "path": "refund-points.json",
